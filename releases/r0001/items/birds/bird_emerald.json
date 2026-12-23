@@ -1,0 +1,46 @@
+{
+    "_comment": "SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.",
+    "id": "bird_emerald",
+    "name": "Emerald Bird",
+    "description": "A beautiful emerald-colored bird.",
+    "category": "bird_skin",
+    "rarity": "rare",
+    "price": {
+        "coins": 600
+    },
+    "tags": [
+        "green",
+        "nature"
+    ],
+    "render": {
+        "recipe": {
+            "base": "blue",
+            "ops": [
+                {
+                    "op": "colorize",
+                    "target": "body",
+                    "top": [
+                        80,
+                        255,
+                        160
+                    ],
+                    "bottom": [
+                        20,
+                        140,
+                        90
+                    ]
+                },
+                {
+                    "op": "speckle",
+                    "target": "body",
+                    "color": [
+                        220,
+                        255,
+                        230
+                    ]
+                }
+            ]
+        }
+    },
+    "order": 40
+}

@@ -1,0 +1,2 @@
+# Test dependencies. The root tests also need the previews requirements.
+pytest>=7

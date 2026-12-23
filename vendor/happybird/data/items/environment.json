@@ -1,0 +1,361 @@
+{
+ "items": [
+  {
+   "id": "pipe_classic",
+   "name": "Classic Pipes",
+   "description": "The pipes you know.",
+   "category": "pipe_skin",
+   "rarity": "common",
+   "acquisition": "default",
+   "render": {
+    "default": true,
+    "ops": [
+     {
+      "op": "brighten",
+      "target": "all",
+      "amount": 0
+     }
+    ]
+   },
+   "order": 10
+  },
+  {
+   "id": "pipe_ice",
+   "name": "Ice Pipes",
+   "description": "Frozen solid.",
+   "category": "pipe_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 400
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "color": [
+       120,
+       200,
+       255
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "winter",
+    "ice"
+   ],
+   "order": 11
+  },
+  {
+   "id": "pipe_midnight",
+   "name": "Midnight Pipes",
+   "description": "Deep blue and quiet.",
+   "category": "pipe_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 420
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "color": [
+       70,
+       80,
+       160
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "night"
+   ],
+   "order": 12
+  },
+  {
+   "id": "pipe_candy",
+   "name": "Candy Pipes",
+   "description": "Sweet, but still solid.",
+   "category": "pipe_skin",
+   "rarity": "rare",
+   "price": {
+    "coins": 850
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "color": [
+       255,
+       120,
+       180
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "pink"
+   ],
+   "order": 13
+  },
+  {
+   "id": "pipe_lava",
+   "name": "Lava Pipes",
+   "description": "Still cooling down.",
+   "category": "pipe_skin",
+   "rarity": "rare",
+   "price": {
+    "coins": 1000
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "top": [
+       255,
+       170,
+       50
+      ],
+      "bottom": [
+       190,
+       40,
+       20
+      ]
+     }
+    ]
+   },
+   "unlock_conditions": [
+    {
+     "type": "event",
+     "id": "lightning_storm"
+    }
+   ],
+   "tags": [
+    "fire"
+   ],
+   "order": 14
+  },
+  {
+   "id": "pipe_sakura",
+   "name": "Sakura Pipes",
+   "description": "Petal pink for spring.",
+   "category": "pipe_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 450
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "color": [
+       255,
+       170,
+       205
+      ]
+     }
+    ]
+   },
+   "availability": {
+    "type": "seasonal",
+    "event": "spring"
+   },
+   "tags": [
+    "spring",
+    "pink"
+   ],
+   "order": 15
+  },
+  {
+   "id": "pipe_ancient",
+   "name": "Ancient Pipe",
+   "description": "Worn by a thousand years of wind.",
+   "category": "pipe_skin",
+   "rarity": "epic",
+   "price": {
+    "coins": 2400
+   },
+   "render": {
+    "ops": [
+     {
+      "op": "colorize",
+      "target": "all",
+      "color": [
+       172,
+       152,
+       112
+      ]
+     },
+     {
+      "op": "speckle",
+      "target": "all",
+      "color": [
+       110,
+       95,
+       70
+      ]
+     }
+    ]
+   },
+   "secret": true,
+   "hint": "PASS HALF A THOUSAND PIPES",
+   "unlock_conditions": [
+    {
+     "type": "achievement",
+     "id": "pipe_dream"
+    }
+   ],
+   "tags": [
+    "stone"
+   ],
+   "order": 16
+  },
+  {
+   "id": "cloud_classic",
+   "name": "Classic Clouds",
+   "description": "Fluffy and white.",
+   "category": "cloud_skin",
+   "rarity": "common",
+   "acquisition": "default",
+   "render": {
+    "default": true,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "alpha": 255
+   },
+   "order": 30
+  },
+  {
+   "id": "cloud_pink",
+   "name": "Cotton Candy Clouds",
+   "description": "Pink and puffy.",
+   "category": "cloud_skin",
+   "rarity": "common",
+   "price": {
+    "coins": 160
+   },
+   "render": {
+    "color": [
+     255,
+     200,
+     225
+    ],
+    "alpha": 235
+   },
+   "tags": [
+    "pink"
+   ],
+   "order": 31
+  },
+  {
+   "id": "cloud_mint",
+   "name": "Mint Clouds",
+   "description": "A cool green haze.",
+   "category": "cloud_skin",
+   "rarity": "common",
+   "price": {
+    "coins": 160
+   },
+   "render": {
+    "color": [
+     200,
+     245,
+     225
+    ],
+    "alpha": 235
+   },
+   "tags": [
+    "green"
+   ],
+   "order": 32
+  },
+  {
+   "id": "cloud_storm",
+   "name": "Storm Clouds",
+   "description": "Grey and moody.",
+   "category": "cloud_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 380
+   },
+   "render": {
+    "color": [
+     120,
+     128,
+     150
+    ],
+    "alpha": 235
+   },
+   "tags": [
+    "storm"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "thunderstorm"
+    }
+   ],
+   "order": 33
+  },
+  {
+   "id": "cloud_golden",
+   "name": "Golden Clouds",
+   "description": "Lit from behind by a very good sunset.",
+   "category": "cloud_skin",
+   "rarity": "rare",
+   "price": {
+    "coins": 900
+   },
+   "render": {
+    "color": [
+     255,
+     224,
+     140
+    ],
+    "alpha": 235
+   },
+   "tags": [
+    "gold"
+   ],
+   "order": 34
+  },
+  {
+   "id": "cloud_aurora",
+   "name": "Aurora Clouds",
+   "description": "Glowing green and violet.",
+   "category": "cloud_skin",
+   "rarity": "epic",
+   "price": {
+    "frag_aurora": 4
+   },
+   "render": {
+    "color": [
+     170,
+     255,
+     215
+    ],
+    "alpha": 235
+   },
+   "acquisition": "fragment",
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "aurora"
+    }
+   ],
+   "tags": [
+    "aurora",
+    "night"
+   ],
+   "order": 35
+  }
+ ]
+}

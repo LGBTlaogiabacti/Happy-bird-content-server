@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-21T11:50:14Z",
+  "server": {
+    "version": "1.0.0"
+  },
+  "channel": {
+    "id": "v2_5",
+    "path": "/content/",
+    "game_versions": "2.5.x",
+    "minimum_game_version": "2.5.0"
+  },
+  "verified_against_game": "2.5.0",
+  "manifest_path": "/content/manifest.json",
+  "current_release": {
+    "release_id": "r0001",
+    "type": "publish",
+    "rollback_of": null,
+    "content_version": "2.5.0",
+    "manifest_version": 1,
+    "manifest_sha256": "3baf97c79316ca6dd2caab754e0d546a84c4223cb63a317c5356d45718232a1b",
+    "created_at": "2026-12-20T14:35:56Z",
+    "source_commit": "local",
+    "publisher": "local-test",
+    "items_total": 3,
+    "items_enabled": 3,
+    "items_withdrawn": 0,
+    "channel": "v2_5",
+    "compatible_game_versions": "2.5.x",
+    "minimum_game_version": "2.5.0",
+    "validation": {
+      "status": "passed",
+      "publishable_items": 3,
+      "warnings": 0
+    },
+    "signature": {
+      "status": "unsigned",
+      "public_key_fingerprint": ""
+    },
+    "deployment": {
+      "status": "pending",
+      "checked_at": null,
+      "detail": ""
+    },
+    "changes": {
+      "added": [
+        "bird_emerald",
+        "bird_galaxy",
+        "pipe_gold"
+      ],
+      "updated": [],
+      "withdrawn": [],
+      "reactivated": []
+    }
+  },
+  "counts": {
+    "total": 3,
+    "enabled": 3,
+    "bird_skin": 2,
+    "pipe_skin": 1,
+    "withdrawn": 0
+  },
+  "signing": {
+    "configured_public_key": "",
+    "status": "unsigned"
+  },
+  "recent_releases": [
+    {
+      "release_id": "r0001",
+      "type": "publish",
+      "content_version": "2.5.0",
+      "created_at": "2026-12-20T14:35:56Z",
+      "items_enabled": 3,
+      "items_total": 3,
+      "signature": {
+        "status": "unsigned",
+        "public_key_fingerprint": ""
+      },
+      "deployment": {
+        "status": "pending",
+        "checked_at": null,
+        "detail": ""
+      },
+      "rollback_of": null,
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "compatible_game_versions": "2.5.x"
+    }
+  ]
+}

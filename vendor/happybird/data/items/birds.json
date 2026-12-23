@@ -1,0 +1,512 @@
+{
+ "items": [
+  {
+   "id": "bird_blue",
+   "name": "Blue Bird",
+   "description": "The classic Happy Bird.",
+   "category": "bird_skin",
+   "rarity": "common",
+   "acquisition": "default",
+   "render": {
+    "skin": "blue"
+   },
+   "order": 10
+  },
+  {
+   "id": "bird_red",
+   "name": "Red Bird",
+   "description": "A fiery red flyer.",
+   "category": "bird_skin",
+   "rarity": "common",
+   "acquisition": "default",
+   "render": {
+    "skin": "red"
+   },
+   "order": 11
+  },
+  {
+   "id": "bird_yellow",
+   "name": "Yellow Bird",
+   "description": "A sunny yellow flyer.",
+   "category": "bird_skin",
+   "rarity": "common",
+   "acquisition": "default",
+   "render": {
+    "skin": "yellow"
+   },
+   "order": 12
+  },
+  {
+   "id": "bird_black",
+   "name": "Shadow Bird",
+   "description": "A dark bird found by the curious.",
+   "category": "bird_skin",
+   "rarity": "epic",
+   "acquisition": "legacy",
+   "render": {
+    "skin": "black"
+   },
+   "order": 20
+  },
+  {
+   "id": "bird_ghost",
+   "name": "Ghost Bird",
+   "description": "Almost not there at all.",
+   "category": "bird_skin",
+   "rarity": "legendary",
+   "acquisition": "legacy",
+   "render": {
+    "skin": "ghost"
+   },
+   "order": 21
+  },
+  {
+   "id": "bird_mint",
+   "name": "Mint Bird",
+   "description": "Cool and fresh as a spring breeze.",
+   "category": "bird_skin",
+   "rarity": "common",
+   "price": {
+    "coins": 150
+   },
+   "tags": [
+    "green",
+    "fresh"
+   ],
+   "render": {
+    "recipe": {
+     "base": "yellow",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "color": [
+        120,
+        224,
+        170
+       ]
+      }
+     ]
+    }
+   },
+   "order": 30
+  },
+  {
+   "id": "bird_rose",
+   "name": "Rose Bird",
+   "description": "Soft pink feathers.",
+   "category": "bird_skin",
+   "rarity": "common",
+   "price": {
+    "coins": 150
+   },
+   "tags": [
+    "pink"
+   ],
+   "render": {
+    "recipe": {
+     "base": "red",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "color": [
+        255,
+        150,
+        190
+       ]
+      }
+     ]
+    }
+   },
+   "order": 31
+  },
+  {
+   "id": "bird_sunset",
+   "name": "Sunset Bird",
+   "description": "Feathers that fade from gold to rose.",
+   "category": "bird_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 350
+   },
+   "tags": [
+    "warm"
+   ],
+   "render": {
+    "recipe": {
+     "base": "yellow",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        255,
+        206,
+        90
+       ],
+       "bottom": [
+        236,
+        92,
+        110
+       ]
+      }
+     ]
+    }
+   },
+   "order": 32
+  },
+  {
+   "id": "bird_frost",
+   "name": "Frost Bird",
+   "description": "Dusted with winter ice.",
+   "category": "bird_skin",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 350
+   },
+   "tags": [
+    "ice",
+    "winter"
+   ],
+   "render": {
+    "recipe": {
+     "base": "blue",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        214,
+        246,
+        255
+       ],
+       "bottom": [
+        110,
+        184,
+        240
+       ]
+      }
+     ]
+    }
+   },
+   "order": 33
+  },
+  {
+   "id": "bird_ember",
+   "name": "Ember Bird",
+   "description": "Still glowing from the last fire.",
+   "category": "bird_skin",
+   "rarity": "rare",
+   "price": {
+    "coins": 800
+   },
+   "tags": [
+    "fire"
+   ],
+   "render": {
+    "recipe": {
+     "base": "red",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        255,
+        160,
+        40
+       ],
+       "bottom": [
+        200,
+        30,
+        20
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        255,
+        230,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   "order": 34
+  },
+  {
+   "id": "bird_cherry",
+   "name": "Cherry Blossom Bird",
+   "description": "Carries the spring wherever it flies.",
+   "category": "bird_skin",
+   "rarity": "rare",
+   "price": {
+    "coins": 900
+   },
+   "tags": [
+    "spring",
+    "pink"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "cherry_blossom"
+    }
+   ],
+   "render": {
+    "recipe": {
+     "base": "red",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        255,
+        214,
+        230
+       ],
+       "bottom": [
+        240,
+        120,
+        172
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        255,
+        255,
+        255
+       ]
+      }
+     ]
+    }
+   },
+   "order": 35
+  },
+  {
+   "id": "bird_prism",
+   "name": "Prism Bird",
+   "description": "Splits the light into every colour.",
+   "category": "bird_skin",
+   "rarity": "epic",
+   "price": {
+    "coins": 2200
+   },
+   "tags": [
+    "rainbow"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "level",
+     "min": 10
+    }
+   ],
+   "render": {
+    "recipe": {
+     "base": "blue",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        255,
+        120,
+        200
+       ],
+       "bottom": [
+        90,
+        200,
+        255
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        255,
+        255,
+        200
+       ]
+      }
+     ]
+    }
+   },
+   "order": 36
+  },
+  {
+   "id": "bird_aurora",
+   "name": "Aurora Bird",
+   "description": "Painted by the northern lights.",
+   "category": "bird_skin",
+   "rarity": "epic",
+   "price": {
+    "frag_aurora": 6
+   },
+   "acquisition": "fragment",
+   "tags": [
+    "aurora",
+    "night"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "aurora"
+    }
+   ],
+   "render": {
+    "recipe": {
+     "base": "blue",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        110,
+        255,
+        190
+       ],
+       "bottom": [
+        150,
+        90,
+        255
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        220,
+        255,
+        240
+       ]
+      }
+     ]
+    }
+   },
+   "order": 37
+  },
+  {
+   "id": "bird_cosmic",
+   "name": "Cosmic Bird",
+   "description": "A traveller from beyond the sky.",
+   "category": "bird_skin",
+   "rarity": "epic",
+   "price": {
+    "frag_cosmic": 6
+   },
+   "acquisition": "fragment",
+   "tags": [
+    "cosmic",
+    "space"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "cosmic"
+    }
+   ],
+   "render": {
+    "recipe": {
+     "base": "blue",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        110,
+        80,
+        220
+       ],
+       "bottom": [
+        24,
+        12,
+        80
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "op": "outline",
+       "target": "all",
+       "color": [
+        40,
+        20,
+        90
+       ]
+      }
+     ]
+    }
+   },
+   "order": 38
+  },
+  {
+   "id": "bird_golden",
+   "name": "Golden Bird",
+   "description": "Legends say it only appears to those who reach top speed.",
+   "category": "bird_skin",
+   "rarity": "legendary",
+   "price": {
+    "frag_golden": 15
+   },
+   "acquisition": "fragment",
+   "secret": true,
+   "hint": "REACH THE TOP SPEED. THEN LOOK AGAIN",
+   "tags": [
+    "gold"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "achievement",
+     "id": "hold_breath"
+    }
+   ],
+   "render": {
+    "recipe": {
+     "base": "yellow",
+     "ops": [
+      {
+       "op": "colorize",
+       "target": "body",
+       "top": [
+        255,
+        238,
+        130
+       ],
+       "bottom": [
+        214,
+        150,
+        20
+       ]
+      },
+      {
+       "op": "speckle",
+       "target": "body",
+       "color": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "op": "brighten",
+       "target": "body",
+       "amount": 8
+      }
+     ]
+    }
+   },
+   "order": 39
+  }
+ ]
+}

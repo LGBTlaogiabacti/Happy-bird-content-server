@@ -1,0 +1,46 @@
+{
+    "_comment": "SAMPLE draft. Move it to content/items/birds/ to publish.",
+    "id": "bird_dusk_ember",
+    "name": "Dusk Ember Bird",
+    "description": "Warm orange feathers with a golden shimmer.",
+    "category": "bird_skin",
+    "rarity": "epic",
+    "price": {
+        "coins": 1800
+    },
+    "tags": [
+        "orange",
+        "warm"
+    ],
+    "render": {
+        "recipe": {
+            "base": "yellow",
+            "ops": [
+                {
+                    "op": "colorize",
+                    "target": "body",
+                    "top": [
+                        255,
+                        170,
+                        70
+                    ],
+                    "bottom": [
+                        220,
+                        80,
+                        60
+                    ]
+                },
+                {
+                    "op": "speckle",
+                    "target": "body",
+                    "color": [
+                        255,
+                        235,
+                        160
+                    ]
+                }
+            ]
+        }
+    },
+    "order": 42
+}

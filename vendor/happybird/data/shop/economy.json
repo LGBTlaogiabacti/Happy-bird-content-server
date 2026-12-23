@@ -1,0 +1,36 @@
+{
+  "welcome_grant": {
+    "coins": 150
+  },
+  "max_armed": 3,
+  "run_rewards": {
+    "enabled": true,
+    "min_pipes": 3,
+    "min_secs": 10,
+    "base": 2,
+    "per_pipe": 1.0,
+    "pipe_cap": 80,
+    "over_cap_rate": 0.5,
+    "total_cap": 200,
+    "medal_bonus": {
+      "bronze": 5,
+      "silver": 15,
+      "gold": 30,
+      "platinum": 60
+    },
+    "new_best_bonus": 10,
+    "event_survived_bonus": 3,
+    "powerup_bonus": 1,
+    "powerup_cap": 20,
+    "modes": {
+      "classic": {
+        "enabled": true,
+        "multiplier": 1.0
+      },
+      "powerup": {
+        "enabled": true,
+        "multiplier": 1.0
+      }
+    }
+  }
+}

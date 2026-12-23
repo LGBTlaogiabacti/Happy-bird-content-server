@@ -1,0 +1,43 @@
+name: Validate content
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['content/**', 'config/**', 'scripts/**', 'vendor/**']
+  push:
+    branches: [main]
+    paths: ['content/**']
+permissions:
+  contents: write            # only used to update the "reports" branch (skipped for pull requests)
+concurrency:
+  group: reports
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: 'scripts/requirements*.txt' }
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt -r scripts/requirements-previews.txt
+      - name: Check vendored game code
+        run: python scripts/sync_vendor.py --check
+      - name: Validate content
+        id: validate
+        continue-on-error: true
+        run: python scripts/validate_content.py --report reports/validation.json
+      - name: Refresh reports
+        run: python scripts/release_tools.py refresh
+      - name: Update reports branch
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/push_reports.sh
+      - name: Fail when validation failed
+        if: steps.validate.outcome == 'failure'
+        run: |
+          echo "Content validation failed; see the 'Validate content' step."
+          exit 1

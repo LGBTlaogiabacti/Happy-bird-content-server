@@ -1,0 +1,14 @@
+{
+    "_readme": "THE ONLY PLACE THAT NAMES THE CONTENT SERVER. Replace base_url with your real HTTPS content folder (it must end where manifest.json lives). While the host is the placeholder YOUR_OFFICIAL_DOMAIN the game makes NO network requests and shows 'content server is not configured'. See docs/V2.5.0_CONTENT_SERVER_SPEC.md and docs/ONLINE_CONTENT_SETUP.md.",
+    "enabled": true,
+    "base_url": "https://YOUR_OFFICIAL_DOMAIN/content/",
+    "manifest_path": "manifest.json",
+    "signature_path": "signatures/manifest.sig",
+    "connect_timeout": 8,
+    "read_timeout": 20,
+    "max_retries": 3,
+    "auto_update": true,
+    "check_on_startup": true,
+    "public_key": "",
+    "require_signature": false
+}

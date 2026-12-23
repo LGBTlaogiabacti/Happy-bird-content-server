@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin - Happy Bird Content Server</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<section id="login-view" class="login" hidden>
+  <h1>Content Server admin</h1>
+  <label for="password">Password</label>
+  <input id="password" type="password" autocomplete="current-password">
+  <button id="login-btn" class="primary">Sign in</button>
+  <p id="login-msg" class="msg"></p>
+</section>
+<div id="app" hidden>
+  <header class="bar"><strong>Happy Bird Content Server</strong>
+    <nav id="tabs"><button data-tab="overview" class="on">Overview</button><button data-tab="content">Content</button><button data-tab="publish">Publish</button><button data-tab="releases">Releases</button></nav>
+    <button id="logout-btn">Sign out</button></header>
+  <main>
+    <div id="banner" class="banner" hidden></div>
+    <section id="tab-overview"></section>
+    <section id="tab-content" hidden></section>
+    <section id="tab-publish" hidden></section>
+    <section id="tab-releases" hidden></section>
+  </main>
+</div>
+<script src="/admin/admin.js" type="module"></script>
+</body>
+</html>

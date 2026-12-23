@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Bird Content Server</title>
+<meta name="description" content="Online skins for Happy Bird: available content, current manifest and server status.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>Happy Bird Content Server</strong><nav><a href="#birds">Bird skins</a><a href="#pipes">Pipe skins</a><a href="#manifest">Manifest</a><a href="#status">Status</a></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Online content for Happy Bird</h1>
+    <p>Skins are delivered as signed-or-hashed data files. The game checks this server from Settings, then Online Content. No account or player data is ever sent.</p>
+    <dl class="facts" id="facts"></dl>
+  </section>
+  <section id="birds"><h2>Bird skins <span class="count" id="bird-count"></span></h2><div class="grid" id="birds-grid"></div></section>
+  <section id="pipes"><h2>Pipe skins <span class="count" id="pipe-count"></span></h2><div class="grid" id="pipes-grid"></div></section>
+  <section id="manifest"><h2>Current manifest</h2><dl class="facts" id="manifest-facts"></dl>
+    <p class="note">To use this server, set <code>base_url</code> in the game's <code>data/online/content_config.json</code> to the content URL above.</p></section>
+  <section id="status"><h2>System status</h2><ul class="status" id="status-list"></ul></section>
+  <section id="releases"><h2>Recent releases</h2><div class="scroll"><table id="release-table"><thead><tr><th>Release</th><th>Type</th><th>Content version</th><th>Date</th><th>Items</th><th>Signature</th><th>Deployment</th></tr></thead><tbody></tbody></table></div></section>
+</main>
+<footer class="wrap"><p id="generated"></p></footer>
+<script src="/site.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+private.key
+keys/
+reports/
+*.new
+*.old
+.netlify/

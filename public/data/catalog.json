@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "bird_emerald",
+      "type": "bird_skin",
+      "name": "Emerald Bird",
+      "description": "A beautiful emerald-colored bird.",
+      "rarity": "rare",
+      "price": {
+        "coins": 600
+      },
+      "tags": [
+        "green",
+        "nature"
+      ],
+      "version": 1,
+      "sha256": "805c6507c1b5cd5e8973649641fee477ba5422cfef76b70609fb705bde28506c",
+      "size": 1142,
+      "preview": "previews/bird_emerald.png",
+      "icon": "previews/bird_emerald.icon.png"
+    },
+    {
+      "id": "bird_galaxy",
+      "type": "bird_skin",
+      "name": "Galaxy Bird",
+      "description": "Stardust on deep violet feathers.",
+      "rarity": "legendary",
+      "price": {
+        "coins": 4500
+      },
+      "tags": [
+        "space",
+        "purple"
+      ],
+      "version": 1,
+      "sha256": "8bc2bc62406a93cd5fafe830492d746492a249f9501561f468fff059607dc4bc",
+      "size": 1399,
+      "preview": "previews/bird_galaxy.png",
+      "icon": "previews/bird_galaxy.icon.png"
+    },
+    {
+      "id": "pipe_gold",
+      "type": "pipe_skin",
+      "name": "Golden Pipes",
+      "description": "Elegant golden pipes.",
+      "rarity": "epic",
+      "price": {
+        "coins": 1500
+      },
+      "tags": [],
+      "version": 1,
+      "sha256": "e8413d941b5f3b8ac1aaaa9db54a2a31c3b8bd503afb47bbd9c8f01222880500",
+      "size": 1065,
+      "preview": "previews/pipe_gold.png",
+      "icon": "previews/pipe_gold.icon.png"
+    }
+  ]
+}

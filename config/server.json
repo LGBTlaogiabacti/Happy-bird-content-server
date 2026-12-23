@@ -1,0 +1,6 @@
+{
+  "_comment": "site_url is the Netlify site (no trailing slash). The game's base_url is site_url + /content/. Enable signing only after generating a key (docs/SIGNING_SETUP.md).",
+  "supported_game_version": "2.5.0",
+  "site_url": "",
+  "signing": { "enabled": false, "public_key": "" }
+}

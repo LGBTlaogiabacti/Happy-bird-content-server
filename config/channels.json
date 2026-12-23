@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "_comment": "v1.0 serves ONE channel. The game (v2.5.0) reads a single base_url from data/online/content_config.json and cannot select a channel, so only one entry may have active=true. See docs/VERSION_COMPATIBILITY.md.",
+  "channels": [
+    {
+      "id": "v2_5",
+      "path": "content",
+      "game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validator_profile": "happybird-2.5.0",
+      "types": ["bird_skin", "pipe_skin"],
+      "active": true
+    }
+  ]
+}

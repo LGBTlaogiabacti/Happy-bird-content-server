@@ -1,0 +1,321 @@
+{
+ "items": [
+  {
+   "id": "title_wanderer",
+   "name": "Wanderer",
+   "description": "A title for those who just like to fly.",
+   "category": "title",
+   "rarity": "common",
+   "price": {
+    "coins": 100
+   },
+   "render": {
+    "color": [
+     200,
+     220,
+     255
+    ]
+   },
+   "order": 10
+  },
+  {
+   "id": "title_cloud_hopper",
+   "name": "Cloud Hopper",
+   "description": "Never touches the ground.",
+   "category": "title",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 300
+   },
+   "render": {
+    "color": [
+     190,
+     240,
+     255
+    ]
+   },
+   "order": 11
+  },
+  {
+   "id": "title_sky_baron",
+   "name": "Sky Baron",
+   "description": "Owns the pipes and everything around them.",
+   "category": "title",
+   "rarity": "rare",
+   "price": {
+    "coins": 1200
+   },
+   "render": {
+    "color": [
+     255,
+     210,
+     90
+    ]
+   },
+   "unlock_conditions": [
+    {
+     "type": "level",
+     "min": 15
+    }
+   ],
+   "order": 12
+  },
+  {
+   "id": "title_gem_hunter",
+   "name": "Gem Hunter",
+   "description": "Always has a few shiny things.",
+   "category": "title",
+   "rarity": "rare",
+   "price": {
+    "gems": 12
+   },
+   "render": {
+    "color": [
+     120,
+     226,
+     255
+    ]
+   },
+   "order": 13
+  },
+  {
+   "id": "title_collector",
+   "name": "Collector",
+   "description": "Has quite a few things.",
+   "category": "title",
+   "rarity": "epic",
+   "price": {
+    "coins": 1500
+   },
+   "render": {
+    "color": [
+     255,
+     150,
+     210
+    ]
+   },
+   "unlock_conditions": [
+    {
+     "type": "stat",
+     "name": "items_owned",
+     "min": 20
+    }
+   ],
+   "order": 14
+  },
+  {
+   "id": "title_stargazer",
+   "name": "Stargazer",
+   "description": "Found the hidden star.",
+   "category": "title",
+   "rarity": "epic",
+   "price": {
+    "coins": 800
+   },
+   "render": {
+    "color": [
+     180,
+     190,
+     255
+    ]
+   },
+   "secret": true,
+   "hint": "SOMETHING SHINES IN THE NIGHT SKY",
+   "unlock_conditions": [
+    {
+     "type": "achievement",
+     "id": "sg_observer"
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "badge_star",
+   "name": "Star Badge",
+   "description": "A shiny star.",
+   "category": "badge",
+   "rarity": "common",
+   "price": {
+    "coins": 120
+   },
+   "render": {
+    "shape": "star",
+    "colors": [
+     [
+      255,
+      214,
+      60
+     ],
+     [
+      200,
+      140,
+      20
+     ]
+    ]
+   },
+   "order": 30
+  },
+  {
+   "id": "badge_feather",
+   "name": "Feather Badge",
+   "description": "Light as air.",
+   "category": "badge",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 280
+   },
+   "render": {
+    "shape": "feather",
+    "colors": [
+     [
+      120,
+      210,
+      255
+     ],
+     [
+      60,
+      120,
+      200
+     ]
+    ]
+   },
+   "order": 31
+  },
+  {
+   "id": "badge_clover",
+   "name": "Clover Badge",
+   "description": "Luck is on your side.",
+   "category": "badge",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 300
+   },
+   "render": {
+    "shape": "clover",
+    "colors": [
+     [
+      110,
+      210,
+      100
+     ],
+     [
+      50,
+      130,
+      60
+     ]
+    ]
+   },
+   "order": 32
+  },
+  {
+   "id": "badge_flame",
+   "name": "Flame Badge",
+   "description": "For hot streaks.",
+   "category": "badge",
+   "rarity": "rare",
+   "price": {
+    "coins": 700
+   },
+   "render": {
+    "shape": "flame",
+    "colors": [
+     [
+      255,
+      160,
+      40
+     ],
+     [
+      210,
+      60,
+      20
+     ]
+    ]
+   },
+   "order": 33
+  },
+  {
+   "id": "badge_gem",
+   "name": "Gem Badge",
+   "description": "Sparkles like the real thing.",
+   "category": "badge",
+   "rarity": "rare",
+   "price": {
+    "gems": 15
+   },
+   "render": {
+    "shape": "gem",
+    "colors": [
+     [
+      120,
+      226,
+      255
+     ],
+     [
+      50,
+      150,
+      200
+     ]
+    ]
+   },
+   "order": 34
+  },
+  {
+   "id": "badge_crown",
+   "name": "Crown Badge",
+   "description": "For seasoned pilots.",
+   "category": "badge",
+   "rarity": "epic",
+   "price": {
+    "coins": 2000
+   },
+   "render": {
+    "shape": "crown",
+    "colors": [
+     [
+      255,
+      210,
+      60
+     ],
+     [
+      200,
+      130,
+      20
+     ]
+    ]
+   },
+   "unlock_conditions": [
+    {
+     "type": "level",
+     "min": 20
+    }
+   ],
+   "order": 35
+  },
+  {
+   "id": "badge_cloud",
+   "name": "Cloud Badge",
+   "description": "Soft and fluffy.",
+   "category": "badge",
+   "rarity": "common",
+   "price": {
+    "coins": 140
+   },
+   "render": {
+    "shape": "cloud",
+    "colors": [
+     [
+      235,
+      245,
+      255
+     ],
+     [
+      160,
+      190,
+      220
+     ]
+    ]
+   },
+   "order": 36
+  }
+ ]
+}

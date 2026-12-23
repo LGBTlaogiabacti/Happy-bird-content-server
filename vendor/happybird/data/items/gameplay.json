@@ -1,0 +1,189 @@
+{
+ "items": [
+  {
+   "id": "pass_magnet",
+   "name": "Pick-Up Magnet",
+   "description": "Power-ups are easier to reach. Power-Up Mode only.",
+   "category": "passive",
+   "rarity": "rare",
+   "price": {
+    "coins": 900
+   },
+   "render": {
+    "glyph": "magnet"
+   },
+   "effect": {
+    "id": "pickup_reach",
+    "value": 0.15
+   },
+   "modes": [
+    "powerup"
+   ],
+   "tags": [
+    "power-up"
+   ],
+   "order": 10
+  },
+  {
+   "id": "pass_lucky_charm",
+   "name": "Lucky Charm",
+   "description": "More coins from every run. Power-Up Mode only.",
+   "category": "passive",
+   "rarity": "rare",
+   "price": {
+    "coins": 1000
+   },
+   "render": {
+    "glyph": "clover"
+   },
+   "effect": {
+    "id": "coin_bonus",
+    "value": 0.1
+   },
+   "modes": [
+    "powerup"
+   ],
+   "tags": [
+    "coins"
+   ],
+   "order": 11
+  },
+  {
+   "id": "pass_weather_scanner",
+   "name": "Weather Scanner",
+   "description": "Shows the weather and how long it lasts. Power-Up Mode only.",
+   "category": "passive",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 500
+   },
+   "render": {
+    "glyph": "radar"
+   },
+   "effect": {
+    "id": "weather_scanner",
+    "value": 1
+   },
+   "modes": [
+    "powerup"
+   ],
+   "tags": [
+    "weather"
+   ],
+   "order": 12
+  },
+  {
+   "id": "pass_event_detector",
+   "name": "Event Detector",
+   "description": "Extra warning before a random event. Power-Up Mode only.",
+   "category": "passive",
+   "rarity": "rare",
+   "price": {
+    "coins": 800
+   },
+   "render": {
+    "glyph": "bell"
+   },
+   "effect": {
+    "id": "event_warning",
+    "value": 0.8
+   },
+   "modes": [
+    "powerup"
+   ],
+   "tags": [
+    "events"
+   ],
+   "order": 13
+  },
+  {
+   "id": "cons_starter_shield",
+   "name": "Starter Shield",
+   "description": "Start the run with one shield. Power-Up Mode only.",
+   "category": "consumable",
+   "rarity": "common",
+   "price": {
+    "coins": 60
+   },
+   "render": {
+    "glyph": "shield"
+   },
+   "effect": {
+    "id": "start_shields",
+    "value": 1
+   },
+   "modes": [
+    "powerup"
+   ],
+   "max_stack": 9,
+   "order": 30
+  },
+  {
+   "id": "cons_mega_shield",
+   "name": "Double Shield",
+   "description": "Start the run with two shields. Power-Up Mode only.",
+   "category": "consumable",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 110
+   },
+   "render": {
+    "glyph": "shield"
+   },
+   "effect": {
+    "id": "start_shields",
+    "value": 2
+   },
+   "modes": [
+    "powerup"
+   ],
+   "max_stack": 5,
+   "order": 31
+  },
+  {
+   "id": "cons_score_booster",
+   "name": "Score Booster",
+   "description": "+1 point per pipe for the first 8 pipes. Power-Up Mode only.",
+   "category": "consumable",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 80
+   },
+   "render": {
+    "glyph": "booster"
+   },
+   "effect": {
+    "id": "score_bonus",
+    "value": 1,
+    "passes": 8
+   },
+   "modes": [
+    "powerup"
+   ],
+   "max_stack": 9,
+   "order": 32
+  },
+  {
+   "id": "cons_coin_booster",
+   "name": "Coin Booster",
+   "description": "+25% coins from one run. Power-Up Mode only.",
+   "category": "consumable",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 70
+   },
+   "render": {
+    "glyph": "coin"
+   },
+   "effect": {
+    "id": "coin_bonus",
+    "value": 0.25
+   },
+   "modes": [
+    "powerup"
+   ],
+   "max_stack": 9,
+   "order": 33
+  }
+ ]
+}

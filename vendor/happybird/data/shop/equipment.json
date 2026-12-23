@@ -1,0 +1,60 @@
+{
+  "slots": {
+    "bird_skin": {
+      "label": "BIRD",
+      "capacity": 1,
+      "required": true,
+      "default": "bird_blue",
+      "layer": 0
+    },
+    "accessory_neck": {
+      "label": "NECK",
+      "capacity": 1,
+      "layer": 10
+    },
+    "accessory_eyes": {
+      "label": "EYES",
+      "capacity": 1,
+      "layer": 20
+    },
+    "accessory_head": {
+      "label": "HEAD",
+      "capacity": 1,
+      "layer": 30
+    },
+    "pipe_skin": {
+      "label": "PIPES",
+      "capacity": 1,
+      "required": true,
+      "default": "pipe_classic",
+      "layer": 0
+    },
+    "cloud_skin": {
+      "label": "CLOUDS",
+      "capacity": 1,
+      "required": true,
+      "default": "cloud_classic",
+      "layer": 0
+    },
+    "trail": {
+      "label": "TRAIL",
+      "capacity": 1,
+      "layer": 0
+    },
+    "title": {
+      "label": "TITLE",
+      "capacity": 1,
+      "layer": 0
+    },
+    "badge": {
+      "label": "BADGE",
+      "capacity": 1,
+      "layer": 0
+    },
+    "gameplay_passive": {
+      "label": "PASSIVES",
+      "capacity": 3,
+      "layer": 0
+    }
+  }
+}

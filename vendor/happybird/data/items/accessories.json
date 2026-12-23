@@ -1,0 +1,679 @@
+{
+ "items": [
+  {
+   "id": "acc_party_hat",
+   "name": "Party Hat",
+   "description": "Every flight is a celebration.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "common",
+   "price": {
+    "coins": 120
+   },
+   "render": {
+    "pixels": [
+     "..Y..",
+     ".DRD.",
+     ".DWD.",
+     "DRWRD",
+     "DDDDD"
+    ],
+    "palette": {
+     "Y": [
+      255,
+      226,
+      92
+     ],
+     "D": [
+      83,
+      56,
+      70
+     ],
+     "R": [
+      255,
+      92,
+      140
+     ],
+     "W": [
+      255,
+      255,
+      255
+     ]
+    },
+    "at": [
+     6,
+     -4
+    ]
+   },
+   "tags": [
+    "hat"
+   ],
+   "order": 10
+  },
+  {
+   "id": "acc_cap",
+   "name": "Sky Cap",
+   "description": "A sporty cap with a long brim.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "common",
+   "price": {
+    "coins": 150
+   },
+   "render": {
+    "pixels": [
+     "..RRRR..",
+     ".RRRRRR.",
+     ".DDDDDDD"
+    ],
+    "palette": {
+     "R": [
+      230,
+      60,
+      70
+     ],
+     "D": [
+      83,
+      56,
+      70
+     ]
+    },
+    "at": [
+     6,
+     -2
+    ]
+   },
+   "tags": [
+    "hat"
+   ],
+   "order": 11
+  },
+  {
+   "id": "acc_flower",
+   "name": "Daisy",
+   "description": "A little flower for a good mood.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "common",
+   "price": {
+    "coins": 120
+   },
+   "render": {
+    "pixels": [
+     ".W.",
+     "WYW",
+     ".W.",
+     ".G."
+    ],
+    "palette": {
+     "W": [
+      255,
+      255,
+      255
+     ],
+     "Y": [
+      255,
+      214,
+      60
+     ],
+     "G": [
+      96,
+      190,
+      80
+     ]
+    },
+    "at": [
+     8,
+     -3
+    ]
+   },
+   "tags": [
+    "flower",
+    "spring"
+   ],
+   "order": 12
+  },
+  {
+   "id": "acc_top_hat",
+   "name": "Top Hat",
+   "description": "Very distinguished.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "rare",
+   "price": {
+    "coins": 800
+   },
+   "render": {
+    "pixels": [
+     ".KKKKK.",
+     ".KKKKK.",
+     ".RRRRR.",
+     ".KKKKK.",
+     "KKKKKKK"
+    ],
+    "palette": {
+     "K": [
+      44,
+      38,
+      54
+     ],
+     "R": [
+      200,
+      60,
+      70
+     ]
+    },
+    "at": [
+     6,
+     -4
+    ]
+   },
+   "tags": [
+    "hat",
+    "fancy"
+   ],
+   "order": 13
+  },
+  {
+   "id": "acc_wizard_hat",
+   "name": "Wizard Hat",
+   "description": "Stars sewn into every fold.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "rare",
+   "price": {
+    "coins": 900
+   },
+   "render": {
+    "pixels": [
+     "...B...",
+     "..BBB..",
+     "..BYB..",
+     ".BBBBB.",
+     "BBBBBBB"
+    ],
+    "palette": {
+     "B": [
+      90,
+      80,
+      200
+     ],
+     "Y": [
+      255,
+      226,
+      92
+     ]
+    },
+    "at": [
+     6,
+     -4
+    ]
+   },
+   "tags": [
+    "hat",
+    "magic",
+    "cosmic"
+   ],
+   "order": 14
+  },
+  {
+   "id": "acc_crown",
+   "name": "Royal Crown",
+   "description": "Fit for the king of the pipes.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "epic",
+   "price": {
+    "coins": 1800
+   },
+   "render": {
+    "pixels": [
+     "G.G.G.G",
+     "GGGGGGG",
+     "GRGGGRG",
+     "OOOOOOO"
+    ],
+    "palette": {
+     "G": [
+      255,
+      210,
+      60
+     ],
+     "O": [
+      214,
+      146,
+      24
+     ],
+     "R": [
+      230,
+      60,
+      80
+     ]
+    },
+    "at": [
+     6,
+     -3
+    ]
+   },
+   "tags": [
+    "hat",
+    "gold",
+    "royal"
+   ],
+   "order": 15
+  },
+  {
+   "id": "acc_halo",
+   "name": "Halo",
+   "description": "A tiny bit angelic.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "rare",
+   "price": {
+    "gems": 20
+   },
+   "render": {
+    "pixels": [
+     ".YYYYY.",
+     "Y.....Y",
+     ".YYYYY."
+    ],
+    "palette": {
+     "Y": [
+      255,
+      236,
+      120
+     ]
+    },
+    "at": [
+     6,
+     -4
+    ]
+   },
+   "tags": [
+    "gold"
+   ],
+   "order": 16
+  },
+  {
+   "id": "acc_santa_hat",
+   "name": "Santa Hat",
+   "description": "Ho ho hold on!",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 350
+   },
+   "render": {
+    "pixels": [
+     ".....WW.",
+     "...RRRR.",
+     "..RRRRR.",
+     ".RRRRRR.",
+     "WWWWWWWW"
+    ],
+    "palette": {
+     "R": [
+      214,
+      40,
+      50
+     ],
+     "W": [
+      255,
+      255,
+      255
+     ]
+    },
+    "at": [
+     5,
+     -4
+    ]
+   },
+   "availability": {
+    "type": "seasonal",
+    "event": "winter"
+   },
+   "tags": [
+    "winter",
+    "hat"
+   ],
+   "order": 17
+  },
+  {
+   "id": "acc_cosmic_crown",
+   "name": "Cosmic Crown",
+   "description": "Woven from collapsed stars.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "legendary",
+   "price": {
+    "frag_cosmic": 12
+   },
+   "render": {
+    "pixels": [
+     ".C.P.C.",
+     "CPCPCPC",
+     "PPPPPPP",
+     "PCPPPCP",
+     "DDDDDDD"
+    ],
+    "palette": {
+     "C": [
+      110,
+      230,
+      255
+     ],
+     "P": [
+      150,
+      90,
+      255
+     ],
+     "D": [
+      60,
+      30,
+      110
+     ]
+    },
+    "at": [
+     6,
+     -4
+    ]
+   },
+   "acquisition": "fragment",
+   "secret": true,
+   "hint": "SURVIVE THE DAY THE SKY FOLDS IN",
+   "tags": [
+    "cosmic",
+    "royal"
+   ],
+   "unlock_conditions": [
+    {
+     "type": "achievement",
+     "id": "sg_cosmic"
+    }
+   ],
+   "order": 18
+  },
+  {
+   "id": "acc_laurel",
+   "name": "Streak Laurel",
+   "description": "A reward for showing up seven days in a row.",
+   "category": "accessory",
+   "slot": "accessory_head",
+   "rarity": "epic",
+   "price": {},
+   "render": {
+    "pixels": [
+     ".GG...GG.",
+     "G..G.G..G"
+    ],
+    "palette": {
+     "G": [
+      96,
+      190,
+      80
+     ]
+    },
+    "at": [
+     4,
+     -1
+    ]
+   },
+   "acquisition": "reward",
+   "availability": {
+    "type": "exclusive"
+   },
+   "tags": [
+    "reward"
+   ],
+   "order": 19
+  },
+  {
+   "id": "acc_sunglasses",
+   "name": "Cool Shades",
+   "description": "Too bright out there.",
+   "category": "accessory",
+   "slot": "accessory_eyes",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 300
+   },
+   "render": {
+    "pixels": [
+     "KKKKK",
+     "KWKKK",
+     "KKKKK",
+     ".KKK."
+    ],
+    "palette": {
+     "K": [
+      44,
+      38,
+      54
+     ],
+     "W": [
+      120,
+      120,
+      150
+     ]
+    },
+    "at": [
+     9,
+     2
+    ]
+   },
+   "tags": [
+    "glasses"
+   ],
+   "order": 30
+  },
+  {
+   "id": "acc_goggles",
+   "name": "Pilot Goggles",
+   "description": "The strap goes over the head, so no hats.",
+   "category": "accessory",
+   "slot": "accessory_eyes",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 400
+   },
+   "render": {
+    "pixels": [
+     "....BBBBB",
+     "BBBBBLWLB",
+     "....BLLLB",
+     "....BBBBB"
+    ],
+    "palette": {
+     "B": [
+      120,
+      80,
+      50
+     ],
+     "L": [
+      120,
+      210,
+      240
+     ],
+     "W": [
+      255,
+      255,
+      255
+     ]
+    },
+    "at": [
+     5,
+     2
+    ]
+   },
+   "conflicts": [
+    "slot:accessory_head"
+   ],
+   "tags": [
+    "glasses",
+    "pilot"
+   ],
+   "order": 31
+  },
+  {
+   "id": "acc_monocle",
+   "name": "Monocle",
+   "description": "For a refined look.",
+   "category": "accessory",
+   "slot": "accessory_eyes",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 350
+   },
+   "render": {
+    "pixels": [
+     ".YYYY.",
+     "Y....Y",
+     "Y....Y",
+     "Y....Y",
+     ".YYYY.",
+     "Y.....",
+     "Y....."
+    ],
+    "palette": {
+     "Y": [
+      255,
+      214,
+      60
+     ]
+    },
+    "at": [
+     8,
+     1
+    ]
+   },
+   "tags": [
+    "glasses",
+    "fancy"
+   ],
+   "order": 32
+  },
+  {
+   "id": "acc_scarf",
+   "name": "Cozy Scarf",
+   "description": "Warm wings, warm neck.",
+   "category": "accessory",
+   "slot": "accessory_neck",
+   "rarity": "uncommon",
+   "price": {
+    "coins": 320
+   },
+   "render": {
+    "pixels": [
+     "RRR.",
+     "WRR.",
+     "RRW.",
+     "RWR.",
+     "RRR.",
+     ".RW.",
+     ".RR."
+    ],
+    "palette": {
+     "R": [
+      214,
+      60,
+      70
+     ],
+     "W": [
+      255,
+      255,
+      255
+     ]
+    },
+    "at": [
+     7,
+     5
+    ]
+   },
+   "tags": [
+    "winter"
+   ],
+   "order": 50
+  },
+  {
+   "id": "acc_bowtie",
+   "name": "Bow Tie",
+   "description": "Dressed for the occasion.",
+   "category": "accessory",
+   "slot": "accessory_neck",
+   "rarity": "common",
+   "price": {
+    "coins": 180
+   },
+   "render": {
+    "pixels": [
+     "RR.RR",
+     "RRDRR",
+     "RR.RR"
+    ],
+    "palette": {
+     "R": [
+      214,
+      60,
+      90
+     ],
+     "D": [
+      83,
+      56,
+      70
+     ]
+    },
+    "at": [
+     6,
+     8
+    ]
+   },
+   "tags": [
+    "fancy"
+   ],
+   "order": 51
+  },
+  {
+   "id": "acc_bell",
+   "name": "Bell Collar",
+   "description": "Jingle jingle!",
+   "category": "accessory",
+   "slot": "accessory_neck",
+   "rarity": "common",
+   "price": {
+    "coins": 180
+   },
+   "render": {
+    "pixels": [
+     "DD.",
+     "DD.",
+     "DD.",
+     "DDG",
+     ".GG",
+     ".GG"
+    ],
+    "palette": {
+     "D": [
+      190,
+      50,
+      50
+     ],
+     "G": [
+      255,
+      210,
+      60
+     ]
+    },
+    "at": [
+     8,
+     6
+    ]
+   },
+   "tags": [
+    "cute"
+   ],
+   "order": 52
+  }
+ ]
+}

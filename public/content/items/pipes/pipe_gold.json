@@ -1,0 +1,46 @@
+{
+    "_comment": "SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.",
+    "id": "pipe_gold",
+    "name": "Golden Pipes",
+    "description": "Elegant golden pipes.",
+    "category": "pipe_skin",
+    "rarity": "epic",
+    "price": {
+        "coins": 1500
+    },
+    "render": {
+        "ops": [
+            {
+                "op": "colorize",
+                "target": "all",
+                "top": [
+                    255,
+                    235,
+                    120
+                ],
+                "bottom": [
+                    210,
+                    150,
+                    20
+                ]
+            }
+        ],
+        "night_ops": [
+            {
+                "op": "colorize",
+                "target": "all",
+                "top": [
+                    200,
+                    175,
+                    80
+                ],
+                "bottom": [
+                    140,
+                    95,
+                    15
+                ]
+            }
+        ]
+    },
+    "order": 17
+}

@@ -1,0 +1,64 @@
+{
+  "currencies": [
+    {
+      "id": "coins",
+      "name": "COINS",
+      "short": "COINS",
+      "kind": "currency",
+      "color": [
+        255,
+        214,
+        80
+      ],
+      "value": 1
+    },
+    {
+      "id": "gems",
+      "name": "SKY GEMS",
+      "short": "GEMS",
+      "kind": "currency",
+      "color": [
+        120,
+        226,
+        255
+      ],
+      "value": 40
+    },
+    {
+      "id": "frag_golden",
+      "name": "GOLDEN FRAGMENTS",
+      "short": "GOLDEN",
+      "kind": "fragment",
+      "color": [
+        255,
+        200,
+        60
+      ],
+      "value": 90
+    },
+    {
+      "id": "frag_cosmic",
+      "name": "COSMIC FRAGMENTS",
+      "short": "COSMIC",
+      "kind": "fragment",
+      "color": [
+        160,
+        110,
+        255
+      ],
+      "value": 70
+    },
+    {
+      "id": "frag_aurora",
+      "name": "AURORA FRAGMENTS",
+      "short": "AURORA",
+      "kind": "fragment",
+      "color": [
+        110,
+        255,
+        190
+      ],
+      "value": 60
+    }
+  ]
+}

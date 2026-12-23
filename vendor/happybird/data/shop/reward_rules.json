@@ -1,0 +1,274 @@
+{
+  "rules": [
+    {
+      "id": "ach_bronze",
+      "on": "achievement",
+      "match": {
+        "tier": "bronze"
+      },
+      "grant": {
+        "coins": 10
+      },
+      "once": "ach:{key}",
+      "label": "Achievement"
+    },
+    {
+      "id": "ach_silver",
+      "on": "achievement",
+      "match": {
+        "tier": "silver"
+      },
+      "grant": {
+        "coins": 25
+      },
+      "once": "ach:{key}",
+      "label": "Achievement"
+    },
+    {
+      "id": "ach_gold",
+      "on": "achievement",
+      "match": {
+        "tier": "gold"
+      },
+      "grant": {
+        "coins": 60,
+        "gems": 2
+      },
+      "once": "ach:{key}",
+      "label": "Gold achievement"
+    },
+    {
+      "id": "ach_platinum",
+      "on": "achievement",
+      "match": {
+        "tier": "platinum"
+      },
+      "grant": {
+        "coins": 150,
+        "gems": 5
+      },
+      "once": "ach:{key}",
+      "label": "Platinum achievement"
+    },
+    {
+      "id": "golden_breath",
+      "on": "achievement",
+      "match": {
+        "key": "hold_breath"
+      },
+      "grant": {
+        "frag_golden": 3
+      },
+      "once": "fragach:{key}",
+      "label": "Golden fragments"
+    },
+    {
+      "id": "cosmic_survivor",
+      "on": "achievement",
+      "match": {
+        "key": "sg_cosmic"
+      },
+      "grant": {
+        "frag_cosmic": 3
+      },
+      "once": "fragach:{key}",
+      "label": "Cosmic fragments"
+    },
+    {
+      "id": "wx_basic",
+      "on": "weather_discovered",
+      "match": {
+        "rarity": [
+          "basic",
+          "common"
+        ]
+      },
+      "grant": {
+        "coins": 10
+      },
+      "once": "wx:{weather}",
+      "label": "Weather discovery"
+    },
+    {
+      "id": "wx_uncommon",
+      "on": "weather_discovered",
+      "match": {
+        "rarity": "uncommon"
+      },
+      "grant": {
+        "coins": 25
+      },
+      "once": "wx:{weather}",
+      "label": "Weather discovery"
+    },
+    {
+      "id": "wx_rare",
+      "on": "weather_discovered",
+      "match": {
+        "rarity": "rare"
+      },
+      "grant": {
+        "coins": 50,
+        "gems": 1
+      },
+      "once": "wx:{weather}",
+      "label": "Rare weather"
+    },
+    {
+      "id": "wx_epic",
+      "on": "weather_discovered",
+      "match": {
+        "rarity": "epic"
+      },
+      "grant": {
+        "coins": 90,
+        "gems": 2
+      },
+      "once": "wx:{weather}",
+      "label": "Epic weather"
+    },
+    {
+      "id": "wx_legendary",
+      "on": "weather_discovered",
+      "match": {
+        "rarity": "legendary"
+      },
+      "grant": {
+        "coins": 150,
+        "gems": 4
+      },
+      "once": "wx:{weather}",
+      "label": "Legendary weather"
+    },
+    {
+      "id": "wx_aurora",
+      "on": "weather_discovered",
+      "match": {
+        "weather": "aurora"
+      },
+      "grant": {
+        "frag_aurora": 2
+      },
+      "once": "wxfrag:{weather}",
+      "label": "Aurora fragments"
+    },
+    {
+      "id": "wx_cosmic",
+      "on": "weather_discovered",
+      "match": {
+        "weather": "cosmic"
+      },
+      "grant": {
+        "frag_cosmic": 2
+      },
+      "once": "wxfrag:{weather}",
+      "label": "Cosmic fragments"
+    },
+    {
+      "id": "ev_common",
+      "on": "pu_event",
+      "match": {
+        "rarity": "common"
+      },
+      "grant": {
+        "coins": 8
+      },
+      "once": "ev:{id}",
+      "label": "First event"
+    },
+    {
+      "id": "ev_rare",
+      "on": "pu_event",
+      "match": {
+        "rarity": "rare"
+      },
+      "grant": {
+        "coins": 30,
+        "gems": 1
+      },
+      "once": "ev:{id}",
+      "label": "Rare event"
+    },
+    {
+      "id": "ev_epic",
+      "on": "pu_event",
+      "match": {
+        "rarity": "epic"
+      },
+      "grant": {
+        "coins": 60,
+        "gems": 2
+      },
+      "once": "ev:{id}",
+      "label": "Epic event"
+    },
+    {
+      "id": "ev_legendary",
+      "on": "pu_event",
+      "match": {
+        "rarity": "legendary"
+      },
+      "grant": {
+        "coins": 120,
+        "gems": 3,
+        "frag_cosmic": 1
+      },
+      "once": "ev:{id}",
+      "label": "Legendary event"
+    },
+    {
+      "id": "lvl_5",
+      "on": "level",
+      "every": 5,
+      "min_level": 5,
+      "grant": {
+        "coins": 40
+      },
+      "once": "lvl:{level}",
+      "label": "Level milestone"
+    },
+    {
+      "id": "lvl_10",
+      "on": "level",
+      "every": 10,
+      "min_level": 10,
+      "grant": {
+        "gems": 3
+      },
+      "once": "lvlgem:{level}",
+      "label": "Level milestone"
+    }
+  ],
+  "loot": {
+    "run_fragments": [
+      {
+        "fragment": "frag_golden",
+        "min_pipes": 25,
+        "chance": 0.06,
+        "amount": 1,
+        "modes": [
+          "classic",
+          "powerup"
+        ]
+      },
+      {
+        "fragment": "frag_aurora",
+        "min_pipes": 15,
+        "chance": 0.08,
+        "amount": 1,
+        "modes": [
+          "powerup"
+        ]
+      },
+      {
+        "fragment": "frag_cosmic",
+        "min_pipes": 20,
+        "chance": 0.07,
+        "amount": 1,
+        "modes": [
+          "powerup"
+        ]
+      }
+    ]
+  }
+}

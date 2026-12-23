@@ -1,0 +1,356 @@
+{
+ "items": [
+  {
+   "id": "trail_dots",
+   "name": "Pixel Trail",
+   "description": "A simple trail of dots.",
+   "category": "trail",
+   "rarity": "common",
+   "render": {
+    "kind": "dots",
+    "colors": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      226,
+      92
+     ]
+    ]
+   },
+   "price": {
+    "coins": 200
+   },
+   "order": 10
+  },
+  {
+   "id": "trail_sparkle",
+   "name": "Sparkle Trail",
+   "description": "Leaves a little glitter behind.",
+   "category": "trail",
+   "rarity": "uncommon",
+   "render": {
+    "kind": "sparkle",
+    "colors": [
+     [
+      255,
+      244,
+      160
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   },
+   "price": {
+    "coins": 450
+   },
+   "order": 11
+  },
+  {
+   "id": "trail_hearts",
+   "name": "Heart Trail",
+   "description": "Spreads the love.",
+   "category": "trail",
+   "rarity": "uncommon",
+   "render": {
+    "kind": "hearts",
+    "colors": [
+     [
+      255,
+      110,
+      150
+     ],
+     [
+      255,
+      180,
+      200
+     ]
+    ]
+   },
+   "price": {
+    "coins": 500
+   },
+   "order": 12
+  },
+  {
+   "id": "trail_embers",
+   "name": "Ember Trail",
+   "description": "Hot sparks drifting back.",
+   "category": "trail",
+   "rarity": "rare",
+   "render": {
+    "kind": "embers",
+    "colors": [
+     [
+      255,
+      170,
+      40
+     ],
+     [
+      255,
+      90,
+      30
+     ]
+    ]
+   },
+   "price": {
+    "coins": 950
+   },
+   "order": 13
+  },
+  {
+   "id": "trail_stars",
+   "name": "Star Trail",
+   "description": "A path of tiny stars.",
+   "category": "trail",
+   "rarity": "rare",
+   "render": {
+    "kind": "stars",
+    "colors": [
+     [
+      255,
+      244,
+      160
+     ],
+     [
+      160,
+      200,
+      255
+     ]
+    ]
+   },
+   "unlock_conditions": [
+    {
+     "type": "weather",
+     "id": "meteor_shower"
+    }
+   ],
+   "tags": [
+    "space"
+   ],
+   "price": {
+    "coins": 1000
+   },
+   "order": 14
+  },
+  {
+   "id": "trail_ribbon",
+   "name": "Aurora Ribbon",
+   "description": "A long ribbon of northern light.",
+   "category": "trail",
+   "rarity": "epic",
+   "render": {
+    "kind": "ribbon",
+    "colors": [
+     [
+      110,
+      255,
+      190
+     ],
+     [
+      150,
+      90,
+      255
+     ]
+    ]
+   },
+   "tags": [
+    "aurora"
+   ],
+   "price": {
+    "gems": 45
+   },
+   "order": 15
+  },
+  {
+   "id": "trail_snow",
+   "name": "Snowflake Trail",
+   "description": "Falls behind like fresh snow.",
+   "category": "trail",
+   "rarity": "uncommon",
+   "render": {
+    "kind": "snow",
+    "colors": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      190,
+      230,
+      255
+     ]
+    ]
+   },
+   "availability": {
+    "type": "seasonal",
+    "event": "winter"
+   },
+   "tags": [
+    "winter"
+   ],
+   "price": {
+    "coins": 400
+   },
+   "order": 16
+  },
+  {
+   "id": "trail_petals",
+   "name": "Petal Trail",
+   "description": "Blossoms on the breeze.",
+   "category": "trail",
+   "rarity": "uncommon",
+   "render": {
+    "kind": "petals",
+    "colors": [
+     [
+      255,
+      190,
+      215
+     ],
+     [
+      255,
+      230,
+      240
+     ]
+    ]
+   },
+   "availability": {
+    "type": "seasonal",
+    "event": "spring"
+   },
+   "tags": [
+    "spring"
+   ],
+   "price": {
+    "coins": 400
+   },
+   "order": 17
+  },
+  {
+   "id": "trail_leaves",
+   "name": "Leaf Trail",
+   "description": "Autumn leaves in your wake.",
+   "category": "trail",
+   "rarity": "uncommon",
+   "render": {
+    "kind": "leaves",
+    "colors": [
+     [
+      230,
+      130,
+      40
+     ],
+     [
+      190,
+      70,
+      30
+     ]
+    ]
+   },
+   "availability": {
+    "type": "seasonal",
+    "event": "autumn"
+   },
+   "tags": [
+    "autumn"
+   ],
+   "price": {
+    "coins": 400
+   },
+   "order": 18
+  },
+  {
+   "id": "trail_confetti",
+   "name": "Confetti Trail",
+   "description": "Only during the Shop Festival.",
+   "category": "trail",
+   "rarity": "rare",
+   "render": {
+    "kind": "dots",
+    "colors": [
+     [
+      255,
+      92,
+      140
+     ],
+     [
+      92,
+      200,
+      255
+     ],
+     [
+      255,
+      226,
+      92
+     ],
+     [
+      122,
+      206,
+      112
+     ]
+    ]
+   },
+   "availability": {
+    "type": "event",
+    "event": "shop_festival"
+   },
+   "tags": [
+    "party"
+   ],
+   "price": {
+    "coins": 700
+   },
+   "order": 19
+  },
+  {
+   "id": "trail_mystery",
+   "name": "Mystery Trail",
+   "description": "Nobody is sure what it is made of.",
+   "category": "trail",
+   "rarity": "epic",
+   "render": {
+    "kind": "sparkle",
+    "colors": [
+     [
+      200,
+      120,
+      255
+     ],
+     [
+      90,
+      255,
+      220
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   },
+   "secret": true,
+   "hint": "MEET FIVE STRANGE EVENTS",
+   "unlock_conditions": [
+    {
+     "type": "event_count",
+     "min": 5
+    }
+   ],
+   "tags": [
+    "mystery"
+   ],
+   "price": {
+    "gems": 30
+   },
+   "order": 20
+  }
+ ]
+}

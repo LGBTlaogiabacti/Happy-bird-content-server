@@ -1,0 +1,24 @@
+{
+  "daily": {
+    "slots": 6,
+    "discount_chance": 0.5,
+    "discount": [
+      10,
+      30
+    ],
+    "min_affordable": 2,
+    "min_stretch": 1,
+    "max_per_category": 2
+  },
+  "weekly": {
+    "slots": 4,
+    "discount_chance": 0.6,
+    "discount": [
+      15,
+      35
+    ],
+    "min_affordable": 1,
+    "min_stretch": 1,
+    "max_per_category": 2
+  }
+}

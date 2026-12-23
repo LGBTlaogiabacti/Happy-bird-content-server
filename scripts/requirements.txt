@@ -1,0 +1,3 @@
+# Core tools: validate, build manifest, sign, verify, publish, rollback, vendor check.
+# Deliberately NO pygame: the core tools never import it.
+cryptography>=42

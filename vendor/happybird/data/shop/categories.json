@@ -1,0 +1,307 @@
+{
+  "rarities": [
+    {
+      "id": "common",
+      "label": "COMMON",
+      "color": [
+        176,
+        184,
+        196
+      ],
+      "tier": 1,
+      "weight": 50
+    },
+    {
+      "id": "uncommon",
+      "label": "UNCOMMON",
+      "color": [
+        122,
+        206,
+        112
+      ],
+      "tier": 2,
+      "weight": 28
+    },
+    {
+      "id": "rare",
+      "label": "RARE",
+      "color": [
+        92,
+        176,
+        255
+      ],
+      "tier": 3,
+      "weight": 14
+    },
+    {
+      "id": "epic",
+      "label": "EPIC",
+      "color": [
+        192,
+        124,
+        255
+      ],
+      "tier": 4,
+      "weight": 6
+    },
+    {
+      "id": "legendary",
+      "label": "LEGENDARY",
+      "color": [
+        255,
+        192,
+        60
+      ],
+      "tier": 5,
+      "weight": 2
+    }
+  ],
+  "item_categories": {
+    "bird_skin": {
+      "label": "BIRD SKIN",
+      "type": "cosmetic",
+      "render": "skin",
+      "slots": [
+        "bird_skin"
+      ],
+      "group": "bird"
+    },
+    "accessory": {
+      "label": "ACCESSORY",
+      "type": "cosmetic",
+      "render": "accessory",
+      "slots": [
+        "accessory_head",
+        "accessory_eyes",
+        "accessory_neck"
+      ],
+      "group": "accessories"
+    },
+    "pipe_skin": {
+      "label": "PIPE SKIN",
+      "type": "cosmetic",
+      "render": "pipe",
+      "slots": [
+        "pipe_skin"
+      ],
+      "group": "environment"
+    },
+    "cloud_skin": {
+      "label": "CLOUD SKIN",
+      "type": "cosmetic",
+      "render": "cloud",
+      "slots": [
+        "cloud_skin"
+      ],
+      "group": "environment"
+    },
+    "trail": {
+      "label": "TRAIL",
+      "type": "cosmetic",
+      "render": "trail",
+      "slots": [
+        "trail"
+      ],
+      "group": "effects"
+    },
+    "title": {
+      "label": "TITLE",
+      "type": "cosmetic",
+      "render": "title",
+      "slots": [
+        "title"
+      ],
+      "group": "titles"
+    },
+    "badge": {
+      "label": "BADGE",
+      "type": "cosmetic",
+      "render": "badge",
+      "slots": [
+        "badge"
+      ],
+      "group": "titles"
+    },
+    "passive": {
+      "label": "PASSIVE ITEM",
+      "type": "passive",
+      "render": "glyph",
+      "slots": [
+        "gameplay_passive"
+      ],
+      "group": "gameplay"
+    },
+    "consumable": {
+      "label": "CONSUMABLE",
+      "type": "consumable",
+      "render": "glyph",
+      "slots": [],
+      "group": "gameplay"
+    }
+  },
+  "inventory_groups": [
+    {
+      "id": "all",
+      "label": "ALL"
+    },
+    {
+      "id": "equipped",
+      "label": "EQUIPPED"
+    },
+    {
+      "id": "bird",
+      "label": "BIRD"
+    },
+    {
+      "id": "accessories",
+      "label": "ACCESSORIES"
+    },
+    {
+      "id": "environment",
+      "label": "ENVIRONMENT"
+    },
+    {
+      "id": "effects",
+      "label": "EFFECTS"
+    },
+    {
+      "id": "gameplay",
+      "label": "GAMEPLAY"
+    },
+    {
+      "id": "titles",
+      "label": "TITLES"
+    }
+  ],
+  "shop_categories": [
+    {
+      "id": "featured",
+      "label": "FEATURED",
+      "source": "featured"
+    },
+    {
+      "id": "daily",
+      "label": "DAILY SHOP",
+      "source": "daily"
+    },
+    {
+      "id": "weekly",
+      "label": "WEEKLY SHOP",
+      "source": "weekly"
+    },
+    {
+      "id": "event",
+      "label": "EVENT ITEMS",
+      "source": "event"
+    },
+    {
+      "id": "special",
+      "label": "SPECIAL ITEMS",
+      "source": "special"
+    },
+    {
+      "id": "secret",
+      "label": "SECRET SHOP",
+      "source": "secret"
+    },
+    {
+      "id": "bundles",
+      "label": "BUNDLES",
+      "source": "bundles"
+    },
+    {
+      "id": "all",
+      "label": "ALL ITEMS",
+      "source": "all"
+    },
+    {
+      "id": "birds",
+      "label": "BIRD SKINS",
+      "filter": {
+        "categories": [
+          "bird_skin"
+        ]
+      }
+    },
+    {
+      "id": "accessories",
+      "label": "ACCESSORIES",
+      "filter": {
+        "categories": [
+          "accessory"
+        ]
+      }
+    },
+    {
+      "id": "pipes",
+      "label": "PIPE SKINS",
+      "filter": {
+        "categories": [
+          "pipe_skin"
+        ]
+      }
+    },
+    {
+      "id": "clouds",
+      "label": "CLOUD SKINS",
+      "filter": {
+        "categories": [
+          "cloud_skin"
+        ]
+      }
+    },
+    {
+      "id": "trails",
+      "label": "TRAILS & EFFECTS",
+      "filter": {
+        "categories": [
+          "trail"
+        ]
+      }
+    },
+    {
+      "id": "gameplay",
+      "label": "GAMEPLAY ITEMS",
+      "filter": {
+        "types": [
+          "passive",
+          "consumable"
+        ]
+      }
+    },
+    {
+      "id": "titles",
+      "label": "TITLES & BADGES",
+      "filter": {
+        "categories": [
+          "title",
+          "badge"
+        ]
+      }
+    }
+  ],
+  "price_bands": [
+    {
+      "id": "any",
+      "label": "ANY PRICE"
+    },
+    {
+      "id": "cheap",
+      "label": "UNDER 300",
+      "min": 0,
+      "max": 300
+    },
+    {
+      "id": "mid",
+      "label": "300 - 1000",
+      "min": 301,
+      "max": 1000
+    },
+    {
+      "id": "premium",
+      "label": "OVER 1000",
+      "min": 1001,
+      "max": 1000000000
+    }
+  ]
+}

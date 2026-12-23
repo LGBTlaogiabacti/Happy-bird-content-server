@@ -1,0 +1,85 @@
+# Netlify only HOSTS files: GitHub Actions generates public/ (manifest, hashes, signature, previews) and commits it.
+# There is deliberately NO build command, so the Netlify build never needs Python, pip or SDL and the published bytes are exactly
+# the bytes that were validated and signed in CI.
+#
+# IMPORTANT: never put requirements.txt, Pipfile, pyproject.toml, runtime.txt, .python-version, .tool-versions or mise.toml at the
+# repository ROOT. Netlify's build image detects them and installs Python packages during every deploy (this broke the first
+# deploy). Python tool dependencies live in scripts/requirements*.txt, which Netlify ignores.
+# Do NOT disable Netlify's Secrets Scanning.
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+
+# The game requires: HTTPS, no redirects off the origin, JSON (never HTML) for every content URL, a manifest that is not cached
+# forever. There are NO redirects/SPA fallbacks for /content (an HTML 200 would be rejected by the game).
+# Item URLs are fixed by the game (items/<kind>/<id>.json), so they cannot be content-addressed: they are revalidated instead of
+# being cached "immutable". Old URLs stay available because old files are never deleted from public/content.
+
+[[headers]]
+  for = "/content/manifest.json"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=60, must-revalidate"
+    Access-Control-Allow-Origin = "*"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/content/items/*"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Access-Control-Allow-Origin = "*"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/content/metadata/*"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Access-Control-Allow-Origin = "*"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/content/signatures/*"
+  [headers.values]
+    Content-Type = "application/octet-stream"
+    Cache-Control = "public, max-age=60, must-revalidate"
+    Access-Control-Allow-Origin = "*"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=60, must-revalidate"
+
+[[headers]]
+  for = "/previews/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    Strict-Transport-Security = "max-age=31536000"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "no-store"
