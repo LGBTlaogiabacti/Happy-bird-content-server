@@ -83,7 +83,7 @@ def test_netlify_headers_for_the_game(toml):
 
 def test_every_function_has_a_statically_analysable_route():
     files = sorted(glob.glob(os.path.join(ROOT, 'netlify', 'functions', '*.mjs')))
-    assert len(files) == 8
+    assert len(files) == 9
     paths = []
     for f in files:
         src = open(f, encoding='utf-8').read()
@@ -92,6 +92,8 @@ def test_every_function_has_a_statically_analysable_route():
         assert re.search(r'^export default async', src, re.M), f
         paths.append(m.group(1))
     assert len(paths) == len(set(paths))
+    assert set(paths) == {'/api/admin/data', '/api/admin/dispatch', '/api/admin/preview', '/api/admin/runs', '/api/admin/verify',
+                          '/api/auth/login', '/api/auth/logout', '/api/auth/session', '/api/health'}
 
 
 def test_public_pages_reference_existing_files_and_use_no_inline_code():
@@ -119,6 +121,12 @@ def run(args, cwd, env):
 def test_core_tools_run_without_pygame(tmp_path, blocked):
     work = tmp_path / 'work'
     shutil.copytree(ROOT, work, ignore=shutil.ignore_patterns('node_modules', '.git', '__pycache__', 'reports', '.pytest_cache'))
+    # Run the unsigned steps without the deployed project's signing secret injected, then enable signing explicitly.
+    import json
+    cfg_path = work / 'config' / 'server.json'
+    cfg = json.load(open(cfg_path))
+    cfg['signing'] = {'enabled': False, 'public_key': ''}
+    json.dump(cfg, open(cfg_path, 'w'))
     probe = run(['-c', 'import pygame'], str(work), blocked)
     assert probe.returncode != 0, 'the shim must really block pygame'
     steps = [['scripts/sync_vendor.py', '--check'], ['scripts/validate_content.py'], ['scripts/build_manifest.py'],
@@ -132,10 +140,19 @@ def test_core_tools_run_without_pygame(tmp_path, blocked):
     r = run(['scripts/release_tools.py', 'rollback', '--to', 'r0001', '--no-previews'], str(work), blocked)
     assert r.returncode == 0, r.stdout + r.stderr
     assert run(['scripts/verify_content.py', '--dir', 'public/content'], str(work), blocked).returncode == 0
-    # signing also works without pygame
+    # signing also works without pygame: enable it with a generated key, then publish a new item
     key = tmp_path / 'keys'
     r = run(['scripts/release_tools.py', 'generate-key', '--out', str(key)], str(work), blocked)
     assert r.returncode == 0, r.stdout + r.stderr
+    public = r.stdout.strip().splitlines()[-1].strip()
+    cfg['signing'] = {'enabled': True, 'public_key': public}
+    json.dump(cfg, open(cfg_path, 'w'))
+    (work / 'content' / 'items' / 'birds' / 'bird_signed_nopg.json').write_text(
+        open(work / 'content' / 'items' / 'birds' / 'bird_emerald.json').read().replace('bird_emerald', 'bird_signed_nopg').replace('Emerald', 'SignedNoPg'))
+    r = run(['scripts/release_tools.py', 'publish', '--no-previews', '--key-file', str(key / 'private.key')], str(work), blocked)
+    assert r.returncode == 0 and 'signature: signed' in r.stdout, r.stdout + r.stderr
+    r = run(['scripts/verify_content.py', '--dir', 'public/content'], str(work), blocked)
+    assert r.returncode == 0 and 'signature: verified' in r.stdout, r.stdout + r.stderr
 
 
 def test_publish_with_previews_degrades_gracefully_without_pygame(tmp_path, blocked):

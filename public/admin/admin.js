@@ -7,7 +7,8 @@ const h = (tag, attrs = {}, ...kids) => {
   for (const kid of kids.flat()) if (kid != null && kid !== false) e.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
   return e;
 };
-const S = { msg: null, csrf: null, data: null, health: null, runs: [], filter: { q: '', type: '', rarity: '', status: '' }, sort: 'id', sel: null, tracking: null };
+const S = { msg: null, csrf: null, data: null, health: null, runs: [], filter: { q: '', type: '', rarity: '', status: '' }, sort: 'id', sel: null, tracking: null,
+  verify: null, verifyError: null, verifyBusy: false };
 
 async function api(path, { method = 'GET', body } = {}) {
   const res = await fetch(path, { method, headers: { ...(body ? { 'content-type': 'application/json' } : {}), ...(S.csrf ? { 'x-csrf-token': S.csrf } : {}) }, body: body ? JSON.stringify(body) : undefined });
@@ -75,6 +76,29 @@ function renderOverview() {
     stat('Compatibility', cur ? cur.compatible_game_versions : '2.5.x', cur ? 'minimum game ' + cur.minimum_game_version : ''),
     stat('System health', S.health && S.health.admin_configured && S.health.github_configured ? 'configured' : 'incomplete', lastRun ? `last workflow: ${lastRun.workflow} ${lastRun.conclusion || lastRun.status}` : 'no workflow runs yet')));
   if (cat && cat.validation_errors.length) root.append(h('div', { class: 'panel' }, h('h3', {}, 'Validation errors'), h('ul', {}, cat.validation_errors.map((e) => h('li', { class: 'bad' }, e)))));
+  root.append(verifyPanel());
+}
+
+// ---------------------------------------------------------------- live deployment check (server-side, read-only)
+function verifyPanel() {
+  const panel = h('div', { class: 'panel', id: 'verify-panel' }, h('h3', {}, 'Live deployment check'),
+    h('p', { class: 'muted' }, 'Compares the live manifest, its Ed25519 signature and every enabled item with the current release recorded in the reports branch.'),
+    h('div', { class: 'row' }, h('button', { disabled: S.verifyBusy, onclick: verifyLive }, S.verifyBusy ? 'Checking live site...' : 'Verify live site now')));
+  if (S.verifyError) panel.append(h('p', { class: 'bad', id: 'verify-error' }, 'Live check failed: ' + S.verifyError));
+  if (S.verify) {
+    const v = S.verify;
+    panel.append(h('h3', { class: v.ok ? 'ok' : 'bad', id: 'verify-summary' }, v.ok ? `Live content matches release ${v.release_id || ''}` : 'Live content does NOT match the recorded release'));
+    if (v.checked_at) panel.append(h('p', { class: 'muted' }, 'Checked ' + when(v.checked_at)));
+    if (v.checks && v.checks.length) panel.append(h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, ['Check', 'Result', 'Detail'].map((c) => h('th', {}, c)))),
+      h('tbody', {}, v.checks.map((c) => h('tr', {}, h('td', {}, c.name), h('td', { class: c.ok ? 'ok' : 'bad' }, c.ok ? 'ok' : 'failed'), h('td', {}, c.detail)))))));
+    if (v.errors && v.errors.length) panel.append(h('ul', {}, v.errors.map((e) => h('li', { class: 'bad' }, e))));
+  }
+  return panel;
+}
+async function verifyLive() {
+  if (S.verifyBusy) return;
+  S.verifyBusy = true; S.verifyError = null; S.verify = null; renderOverview();
+  try { S.verify = await api('/api/admin/verify'); } catch (e) { S.verifyError = e.message; } finally { S.verifyBusy = false; renderOverview(); }
 }
 
 // ---------------------------------------------------------------- content manager
@@ -99,6 +123,21 @@ function renderContent() {
     h('dt', {}, 'Missing files'), h('dd', {}, cat.missing_files.length ? cat.missing_files.join(', ') : 'none (enabled manifest entries all have their file)'),
     h('dt', {}, 'Unreferenced'), h('dd', {}, cat.unreferenced_files.length ? cat.unreferenced_files.join(', ') + ' (not in the manifest yet)' : 'none'),
     h('dt', {}, 'Binary assets'), h('dd', {}, 'Happy Bird v2.5.0 items are JSON-only recipes; there are no asset files to check.'))));
+  root.append(manifestPreview());
+}
+function manifestPreview() {
+  const m = S.data && S.data.live_manifest;
+  if (!m) return h('div', { class: 'panel', id: 'manifest-preview' }, h('h3', {}, 'Published manifest (main branch)'), h('p', { class: 'muted' }, 'No published manifest was found on the main branch.'));
+  const entries = Array.isArray(m.content) ? m.content : [];
+  return h('div', { class: 'panel', id: 'manifest-preview' }, h('h3', {}, 'Published manifest (main branch)'),
+    h('p', { class: 'muted' }, 'What the game reads from the static host after the next deployment. Use "Verify live site now" on the Overview tab to compare it with the live CDN.'),
+    h('dl', { class: 'kv' }, h('dt', {}, 'Content version'), h('dd', {}, m.content_version || '-'), h('dt', {}, 'Manifest version'), h('dd', {}, String(m.manifest_version ?? '-')),
+      h('dt', {}, 'Minimum game version'), h('dd', {}, m.minimum_game_version || '-'), h('dt', {}, 'Last updated'), h('dd', {}, m.last_updated || '-'),
+      h('dt', {}, 'Entries'), h('dd', {}, `${entries.filter((e) => e.enabled !== false).length} enabled / ${entries.length} total`)),
+    h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, ['Id', 'Type', 'Version', 'Enabled', 'Size', 'File', 'SHA-256'].map((c) => h('th', {}, c)))),
+      h('tbody', {}, entries.map((e) => h('tr', {}, h('td', {}, e.id), h('td', {}, e.type), h('td', {}, String(e.version)), h('td', { class: e.enabled === false ? 'bad' : 'ok' }, e.enabled === false ? 'no' : 'yes'),
+        h('td', {}, String(e.size)), h('td', {}, e.file), h('td', {}, e.sha256)))))),
+    h('details', {}, h('summary', {}, 'Raw manifest JSON'), h('pre', {}, JSON.stringify(m, null, 2))));
 }
 function visible() {
   const f = S.filter; const q = f.q.trim().toLowerCase();

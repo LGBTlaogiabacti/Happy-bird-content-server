@@ -34,6 +34,11 @@ class Env(object):
     def __init__(self, root):
         self.root = str(root)
         shutil.copytree(os.path.join(ROOT, 'config'), os.path.join(self.root, 'config'))
+        # Unit tests provide their own keys and must not depend on the deployed project's signing configuration.
+        cfg_path = os.path.join(self.root, 'config', 'server.json')
+        cfg = json.load(open(cfg_path))
+        cfg['signing'] = {'enabled': False, 'public_key': ''}
+        json.dump(cfg, open(cfg_path, 'w'))
         for sub in ('items/birds', 'items/pipes', 'drafts/birds', 'drafts/pipes', 'metadata'):
             os.makedirs(os.path.join(self.root, 'content', sub))
         self.project = Project(self.root)

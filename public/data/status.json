@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:50:14Z",
+  "generated_at": "2026-12-24T13:37:41Z",
   "server": {
     "version": "1.0.0"
   },
@@ -12,15 +12,15 @@
   "verified_against_game": "2.5.0",
   "manifest_path": "/content/manifest.json",
   "current_release": {
-    "release_id": "r0001",
+    "release_id": "r0002",
     "type": "publish",
     "rollback_of": null,
-    "content_version": "2.5.0",
+    "content_version": "2.5.1",
     "manifest_version": 1,
-    "manifest_sha256": "3baf97c79316ca6dd2caab754e0d546a84c4223cb63a317c5356d45718232a1b",
-    "created_at": "2026-12-20T14:35:56Z",
-    "source_commit": "local",
-    "publisher": "local-test",
+    "manifest_sha256": "d90db4509a739dff928dd505d5263ef45f1afc774658ea33c5e3a113c45fe457",
+    "created_at": "2026-12-24T13:37:41Z",
+    "source_commit": "0bc3c14bc1c53163784e30e243dab61ba1222701",
+    "publisher": "bootstrap-local",
     "items_total": 3,
     "items_enabled": 3,
     "items_withdrawn": 0,
@@ -33,8 +33,8 @@
       "warnings": 0
     },
     "signature": {
-      "status": "unsigned",
-      "public_key_fingerprint": ""
+      "status": "signed",
+      "public_key_fingerprint": "13a9e240ce3bd303"
     },
     "deployment": {
       "status": "pending",
@@ -42,11 +42,7 @@
       "detail": ""
     },
     "changes": {
-      "added": [
-        "bird_emerald",
-        "bird_galaxy",
-        "pipe_gold"
-      ],
+      "added": [],
       "updated": [],
       "withdrawn": [],
       "reactivated": []
@@ -60,10 +56,34 @@
     "withdrawn": 0
   },
   "signing": {
-    "configured_public_key": "",
-    "status": "unsigned"
+    "configured_public_key": "79664d2d1e01b760ac25ba51956ed3d75f6a06b0db079921eff6952846ddd83a",
+    "status": "signed"
   },
   "recent_releases": [
+    {
+      "release_id": "r0002",
+      "type": "publish",
+      "content_version": "2.5.1",
+      "created_at": "2026-12-24T13:37:41Z",
+      "items_enabled": 3,
+      "items_total": 3,
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "pending",
+        "checked_at": null,
+        "detail": ""
+      },
+      "rollback_of": null,
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "compatible_game_versions": "2.5.x"
+    },
     {
       "release_id": "r0001",
       "type": "publish",

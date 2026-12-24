@@ -1,6 +1,6 @@
 {
-  "_comment": "site_url is the Netlify site (no trailing slash). The game's base_url is site_url + /content/. Enable signing only after generating a key (docs/SIGNING_SETUP.md).",
+  "_comment": "site_url is the Netlify site (no trailing slash). The game's base_url is site_url + /content/. Ed25519 signing is enabled: the matching private key is stored only in the GitHub Actions secret CONTENT_SIGNING_KEY (docs/SIGNING_SETUP.md).",
   "supported_game_version": "2.5.0",
-  "site_url": "",
-  "signing": { "enabled": false, "public_key": "" }
+  "site_url": "https://happy-bird-server-content.netlify.app",
+  "signing": { "enabled": true, "public_key": "79664d2d1e01b760ac25ba51956ed3d75f6a06b0db079921eff6952846ddd83a" }
 }

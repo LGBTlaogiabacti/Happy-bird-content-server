@@ -41,6 +41,12 @@ class Site(object):
         self.root = str(tmp / 'site')
         self.server = server
         shutil.copytree(os.path.join(SERVER, 'config'), os.path.join(self.root, 'config'))
+        # This suite starts unsigned and enables signing explicitly where it tests signatures, so it is independent
+        # of the deployed project's own signing key.
+        cfg_path = os.path.join(self.root, 'config', 'server.json')
+        cfg = json.load(open(cfg_path))
+        cfg['signing'] = {'enabled': False, 'public_key': ''}
+        json.dump(cfg, open(cfg_path, 'w'))
         for sub in ('items/birds', 'items/pipes', 'drafts/birds', 'drafts/pipes', 'metadata'):
             os.makedirs(os.path.join(self.root, 'content', sub))
         server.routes.clear()

@@ -8,7 +8,7 @@
 | Run tests | vendor integrity + Python unit tests | any failure |
 | Validate content | the game's validator over `content/items` | any publishable file invalid, duplicate id, stray file |
 | Check rollback (rollback only) | snapshot exists, hashes match, old manifest parses, items validate, compatible | any problem |
-| Publish release | builder -> manifest -> optional Ed25519 signature -> verification of the generated folder -> snapshot -> `releases/history.json` | validation/signing/verification error: **nothing is written** (output is built beside the live folder and swapped in only after verification) |
+| Publish release | builder -> manifest -> Ed25519 signature (signing is enabled in `config/server.json` and requires the `CONTENT_SIGNING_KEY` secret) -> verification of the generated folder -> snapshot -> `releases/history.json` | validation/signing/verification error: **nothing is written** (output is built beside the live folder and swapped in only after verification) |
 | Commit and push release | commits `public/`, `releases/`, `content/` to `main` | push rejected |
 | Update reports branch | refreshes the dashboard data | - |
 | `deploy-check`: Wait for Netlify and verify live content | polls `SITE_URL/content/` (up to 15 min) until the manifest hash equals the release, then verifies every item and the signature | timeout, mismatch, `SITE_URL` not set |
@@ -18,7 +18,7 @@
 
 ## What the dashboard shows
 
-It reads the **run and its steps from GitHub** and displays them as passed / failed / running / skipped. A dispatch only answers `202 queued`; the UI says "not a result" until the run completes. A run whose deployment check failed is shown red even though the release commit exists, and the release's deployment status stays `failed`/`unverified`.
+It reads the **run and its steps from GitHub** and displays them as passed / failed / running / skipped. A dispatch only answers `202 queued`; the UI says "not a result" until the run completes. A run whose deployment check failed is shown red even though the release commit exists, and the release's deployment status stays `failed`/`unverified`. The Content tab shows the manifest currently committed on `main` (entries + raw JSON); Overview -> **Verify live site now** calls the read-only `/api/admin/verify` function to re-check the live manifest hash, its Ed25519 signature and every enabled item against the current release.
 
 ## Free-tier budget
 

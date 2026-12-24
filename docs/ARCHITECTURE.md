@@ -15,7 +15,7 @@ content-server/
     index.html admin/ public site and admin dashboard (static)
   releases/           history.json + one immutable snapshot per release
   netlify/            functions (admin API) and lib
-  .github/workflows/  ci, validate, publish
+  .github/workflows/  ci, validate, publish (all with explicit permissions)
   tests/ docs/
 ```
 
@@ -24,9 +24,11 @@ content-server/
 1. A maintainer commits item JSON to `content/` (GitHub UI is enough).
 2. `validate.yml` runs the game's validator, renders previews with the game's renderer and pushes JSON reports + previews to the orphan `reports` branch (admin dashboard data).
 3. The admin starts `publish.yml` from the dashboard. The browser talks to a Netlify Function; the Function (server side, holding the GitHub token) calls `workflow_dispatch`.
-4. `publish.yml`: tests -> validate -> manifest via the game's builder -> optional Ed25519 signature -> verification of the output with the game's parser -> snapshot + history -> commit to `main`.
+4. `publish.yml`: tests -> validate -> manifest via the game's builder -> Ed25519 signature (required by the production config; key in `CONTENT_SIGNING_KEY`) -> verification of the output with the game's parser -> snapshot + history -> commit to `main`.
 5. Netlify deploys `public/` (atomic). `deploy-check` polls the live URL until the manifest hash matches, verifies every item and the signature, then records `verified`/`failed`/`unverified` in `releases/history.json`.
-6. The dashboard follows the real workflow run; it never reports success because a request was accepted.
+6. The dashboard follows the real workflow run; it never reports success because a request was accepted. It can also show the manifest committed on `main` (Content tab) and run a read-only live check (`/api/admin/verify`, Overview) against the live CDN.
+
+The admin API has 9 Netlify Functions: `auth-login`, `auth-logout`, `auth-session`, `health`, `admin-data`, `admin-runs`, `admin-preview`, `admin-dispatch`, `admin-verify`. Content authoring stays in GitHub by design; there is no in-browser file editor.
 
 ## Decisions
 
