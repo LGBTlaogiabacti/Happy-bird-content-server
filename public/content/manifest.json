@@ -1,9 +1,19 @@
 {
     "manifest_version": 1,
-    "content_version": "2.5.1",
+    "content_version": "2.5.2",
     "last_updated": "2026-12-24",
     "minimum_game_version": "2.5.0",
     "content": [
+        {
+            "id": "bird_e2e_probe_1224",
+            "type": "bird_skin",
+            "version": 1,
+            "file": "items/birds/bird_e2e_probe_1224.json",
+            "sha256": "ec1908e155b5f60d848f1420749a19fe62eec26d156cdca1de2c481b26a7f057",
+            "size": 1178,
+            "minimum_game_version": "2.5.0",
+            "enabled": true
+        },
         {
             "id": "bird_emerald",
             "type": "bird_skin",

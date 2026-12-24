@@ -1,0 +1,55 @@
+{
+    "_comment": "SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.",
+    "id": "bird_galaxy",
+    "name": "Galaxy Bird",
+    "description": "Stardust on deep violet feathers.",
+    "category": "bird_skin",
+    "rarity": "legendary",
+    "price": {
+        "coins": 4500
+    },
+    "tags": [
+        "space",
+        "purple"
+    ],
+    "render": {
+        "recipe": {
+            "base": "black",
+            "ops": [
+                {
+                    "op": "colorize",
+                    "target": "body",
+                    "top": [
+                        150,
+                        90,
+                        255
+                    ],
+                    "bottom": [
+                        40,
+                        30,
+                        120
+                    ]
+                },
+                {
+                    "op": "colorize",
+                    "target": "wing",
+                    "color": [
+                        255,
+                        120,
+                        220
+                    ]
+                },
+                {
+                    "op": "speckle",
+                    "target": "body",
+                    "color": [
+                        255,
+                        255,
+                        255
+                    ]
+                }
+            ]
+        }
+    },
+    "order": 41
+}

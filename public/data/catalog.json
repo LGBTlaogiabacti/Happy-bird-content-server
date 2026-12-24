@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "bird_e2e_probe_1224",
+      "type": "bird_skin",
+      "name": "E2E Probe Bird",
+      "description": "Disposable probe skin used to verify the production publishing pipeline.",
+      "rarity": "rare",
+      "price": {
+        "coins": 321
+      },
+      "tags": [
+        "probe",
+        "test"
+      ],
+      "version": 1,
+      "sha256": "ec1908e155b5f60d848f1420749a19fe62eec26d156cdca1de2c481b26a7f057",
+      "size": 1178,
+      "preview": "previews/bird_e2e_probe_1224.png",
+      "icon": "previews/bird_e2e_probe_1224.icon.png"
+    },
+    {
       "id": "bird_emerald",
       "type": "bird_skin",
       "name": "Emerald Bird",
