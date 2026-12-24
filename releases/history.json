@@ -145,9 +145,9 @@
         "public_key_fingerprint": "13a9e240ce3bd303"
       },
       "deployment": {
-        "status": "pending",
-        "checked_at": null,
-        "detail": ""
+        "status": "verified",
+        "checked_at": "2026-12-24T14:01:48Z",
+        "detail": "live manifest and every item matched the release"
       },
       "changes": {
         "added": [],
