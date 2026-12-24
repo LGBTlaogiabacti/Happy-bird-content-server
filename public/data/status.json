@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:37:41Z",
+  "generated_at": "2026-12-24T13:41:46Z",
   "server": {
     "version": "1.0.0"
   },
@@ -37,9 +37,9 @@
       "public_key_fingerprint": "13a9e240ce3bd303"
     },
     "deployment": {
-      "status": "pending",
-      "checked_at": null,
-      "detail": ""
+      "status": "verified",
+      "checked_at": "2026-12-24T13:41:46Z",
+      "detail": "live manifest, Ed25519 signature and 3 items matched r0002 (verified 2026-12-24)"
     },
     "changes": {
       "added": [],
@@ -72,9 +72,9 @@
         "public_key_fingerprint": "13a9e240ce3bd303"
       },
       "deployment": {
-        "status": "pending",
-        "checked_at": null,
-        "detail": ""
+        "status": "verified",
+        "checked_at": "2026-12-24T13:41:46Z",
+        "detail": "live manifest, Ed25519 signature and 3 items matched r0002 (verified 2026-12-24)"
       },
       "rollback_of": null,
       "validation": {
