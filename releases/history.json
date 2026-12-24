@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "r0003",
+  "current": "r0004",
   "releases": [
     {
       "release_id": "r0001",
@@ -116,6 +116,45 @@
         ],
         "updated": [],
         "withdrawn": [],
+        "reactivated": []
+      }
+    },
+    {
+      "release_id": "r0004",
+      "type": "rollback",
+      "rollback_of": "r0001",
+      "content_version": "2.5.3",
+      "manifest_version": 1,
+      "manifest_sha256": "4abc09324843fc533c92c571a5651a2d30d8e1c30e63b603642d0e3d709f1ebe",
+      "created_at": "2026-12-24T13:51:26Z",
+      "source_commit": "503c6be13b65f37a2e12dae8ea4e15b8ca440399",
+      "publisher": "LGBTlaogiabacti",
+      "items_total": 4,
+      "items_enabled": 3,
+      "items_withdrawn": 1,
+      "channel": "v2_5",
+      "compatible_game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "pending",
+        "checked_at": null,
+        "detail": ""
+      },
+      "changes": {
+        "added": [],
+        "updated": [],
+        "withdrawn": [
+          "bird_e2e_probe_1224"
+        ],
         "reactivated": []
       }
     }

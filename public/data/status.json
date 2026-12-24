@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:42:41Z",
+  "generated_at": "2026-12-24T13:51:26Z",
   "server": {
     "version": "1.0.0"
   },
@@ -12,24 +12,24 @@
   "verified_against_game": "2.5.0",
   "manifest_path": "/content/manifest.json",
   "current_release": {
-    "release_id": "r0003",
-    "type": "publish",
-    "rollback_of": null,
-    "content_version": "2.5.2",
+    "release_id": "r0004",
+    "type": "rollback",
+    "rollback_of": "r0001",
+    "content_version": "2.5.3",
     "manifest_version": 1,
-    "manifest_sha256": "8c95af18df242f878826b728baaeaf7e0b3eac9020de3e22a2e385a982a434fb",
-    "created_at": "2026-12-24T13:42:21Z",
-    "source_commit": "084fc46b0443887c13c7538940810ac7e5f50a6b",
+    "manifest_sha256": "4abc09324843fc533c92c571a5651a2d30d8e1c30e63b603642d0e3d709f1ebe",
+    "created_at": "2026-12-24T13:51:26Z",
+    "source_commit": "503c6be13b65f37a2e12dae8ea4e15b8ca440399",
     "publisher": "LGBTlaogiabacti",
     "items_total": 4,
-    "items_enabled": 4,
-    "items_withdrawn": 0,
+    "items_enabled": 3,
+    "items_withdrawn": 1,
     "channel": "v2_5",
     "compatible_game_versions": "2.5.x",
     "minimum_game_version": "2.5.0",
     "validation": {
       "status": "passed",
-      "publishable_items": 4,
+      "publishable_items": 3,
       "warnings": 0
     },
     "signature": {
@@ -37,31 +37,55 @@
       "public_key_fingerprint": "13a9e240ce3bd303"
     },
     "deployment": {
-      "status": "verified",
-      "checked_at": "2026-12-24T13:42:41Z",
-      "detail": "live manifest and every item matched the release"
+      "status": "pending",
+      "checked_at": null,
+      "detail": ""
     },
     "changes": {
-      "added": [
+      "added": [],
+      "updated": [],
+      "withdrawn": [
         "bird_e2e_probe_1224"
       ],
-      "updated": [],
-      "withdrawn": [],
       "reactivated": []
     }
   },
   "counts": {
     "total": 4,
-    "enabled": 4,
-    "bird_skin": 3,
+    "enabled": 3,
+    "bird_skin": 2,
     "pipe_skin": 1,
-    "withdrawn": 0
+    "withdrawn": 1
   },
   "signing": {
     "configured_public_key": "79664d2d1e01b760ac25ba51956ed3d75f6a06b0db079921eff6952846ddd83a",
     "status": "signed"
   },
   "recent_releases": [
+    {
+      "release_id": "r0004",
+      "type": "rollback",
+      "content_version": "2.5.3",
+      "created_at": "2026-12-24T13:51:26Z",
+      "items_enabled": 3,
+      "items_total": 4,
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "pending",
+        "checked_at": null,
+        "detail": ""
+      },
+      "rollback_of": "r0001",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "compatible_game_versions": "2.5.x"
+    },
     {
       "release_id": "r0003",
       "type": "publish",

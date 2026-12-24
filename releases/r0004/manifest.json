@@ -1,0 +1,48 @@
+{
+    "manifest_version": 1,
+    "content_version": "2.5.3",
+    "last_updated": "2026-12-24",
+    "minimum_game_version": "2.5.0",
+    "content": [
+        {
+            "id": "bird_emerald",
+            "type": "bird_skin",
+            "version": 1,
+            "file": "items/birds/bird_emerald.json",
+            "sha256": "805c6507c1b5cd5e8973649641fee477ba5422cfef76b70609fb705bde28506c",
+            "size": 1142,
+            "minimum_game_version": "2.5.0",
+            "enabled": true
+        },
+        {
+            "id": "bird_galaxy",
+            "type": "bird_skin",
+            "version": 1,
+            "file": "items/birds/bird_galaxy.json",
+            "sha256": "8bc2bc62406a93cd5fafe830492d746492a249f9501561f468fff059607dc4bc",
+            "size": 1399,
+            "minimum_game_version": "2.5.0",
+            "enabled": true
+        },
+        {
+            "id": "pipe_gold",
+            "type": "pipe_skin",
+            "version": 1,
+            "file": "items/pipes/pipe_gold.json",
+            "sha256": "e8413d941b5f3b8ac1aaaa9db54a2a31c3b8bd503afb47bbd9c8f01222880500",
+            "size": 1065,
+            "minimum_game_version": "2.5.0",
+            "enabled": true
+        },
+        {
+            "id": "bird_e2e_probe_1224",
+            "type": "bird_skin",
+            "version": 1,
+            "file": "items/birds/bird_e2e_probe_1224.json",
+            "sha256": "ec1908e155b5f60d848f1420749a19fe62eec26d156cdca1de2c481b26a7f057",
+            "size": 1178,
+            "minimum_game_version": "2.5.0",
+            "enabled": false
+        }
+    ]
+}
