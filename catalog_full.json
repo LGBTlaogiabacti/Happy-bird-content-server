@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-24T14:07:58Z",
+  "validation": {
+    "ok": true,
+    "publishable": 3,
+    "publishable_valid": 3,
+    "drafts": 1,
+    "drafts_valid": 1,
+    "bird_skin": 3,
+    "pipe_skin": 1,
+    "errors": 0
+  },
+  "validation_errors": [],
+  "duplicates": [],
+  "stray_files": [],
+  "unreferenced_files": [],
+  "missing_files": [],
+  "preview_failures": {},
+  "manifest": {
+    "content_version": "2.5.3",
+    "entries": 4
+  },
+  "items": [
+    {
+      "id": "bird_emerald",
+      "area": "items",
+      "type": "bird_skin",
+      "path": "content/items/birds/bird_emerald.json",
+      "size": 1142,
+      "sha256": "805c6507c1b5cd5e8973649641fee477ba5422cfef76b70609fb705bde28506c",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Emerald Bird",
+      "rarity": "rare",
+      "price": {
+        "coins": 600
+      },
+      "tags": [
+        "green",
+        "nature"
+      ],
+      "order": 40,
+      "description": "A beautiful emerald-colored bird.",
+      "source": "{\n    \"_comment\": \"SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.\",\n    \"id\": \"bird_emerald\",\n    \"name\": \"Emerald Bird\",\n    \"description\": \"A beautiful emerald-colored bird.\",\n    \"category\": \"bird_skin\",\n    \"rarity\": \"rare\",\n    \"price\": {\n        \"coins\": 600\n    },\n    \"tags\": [\n        \"green\",\n        \"nature\"\n    ],\n    \"render\": {\n        \"recipe\": {\n            \"base\": \"blue\",\n            \"ops\": [\n                {\n                    \"op\": \"colorize\",\n                    \"target\": \"body\",\n                    \"top\": [\n                        80,\n                        255,\n                        160\n                    ],\n                    \"bottom\": [\n                        20,\n                        140,\n                        90\n                    ]\n                },\n                {\n                    \"op\": \"speckle\",\n                    \"target\": \"body\",\n                    \"color\": [\n                        220,\n                        255,\n                        230\n                    ]\n                }\n            ]\n        }\n    },\n    \"order\": 40\n}\n",
+      "status": "published",
+      "published_version": 1,
+      "preview": true,
+      "preview_public": true
+    },
+    {
+      "id": "bird_galaxy",
+      "area": "items",
+      "type": "bird_skin",
+      "path": "content/items/birds/bird_galaxy.json",
+      "size": 1399,
+      "sha256": "8bc2bc62406a93cd5fafe830492d746492a249f9501561f468fff059607dc4bc",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Galaxy Bird",
+      "rarity": "legendary",
+      "price": {
+        "coins": 4500
+      },
+      "tags": [
+        "space",
+        "purple"
+      ],
+      "order": 41,
+      "description": "Stardust on deep violet feathers.",
+      "source": "{\n    \"_comment\": \"SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.\",\n    \"id\": \"bird_galaxy\",\n    \"name\": \"Galaxy Bird\",\n    \"description\": \"Stardust on deep violet feathers.\",\n    \"category\": \"bird_skin\",\n    \"rarity\": \"legendary\",\n    \"price\": {\n        \"coins\": 4500\n    },\n    \"tags\": [\n        \"space\",\n        \"purple\"\n    ],\n    \"render\": {\n        \"recipe\": {\n            \"base\": \"black\",\n            \"ops\": [\n                {\n                    \"op\": \"colorize\",\n                    \"target\": \"body\",\n                    \"top\": [\n                        150,\n                        90,\n                        255\n                    ],\n                    \"bottom\": [\n                        40,\n                        30,\n                        120\n                    ]\n                },\n                {\n                    \"op\": \"colorize\",\n                    \"target\": \"wing\",\n                    \"color\": [\n                        255,\n                        120,\n                        220\n                    ]\n                },\n                {\n                    \"op\": \"speckle\",\n                    \"target\": \"body\",\n                    \"color\": [\n                        255,\n                        255,\n                        255\n                    ]\n                }\n            ]\n        }\n    },\n    \"order\": 41\n}\n",
+      "status": "published",
+      "published_version": 1,
+      "preview": true,
+      "preview_public": true
+    },
+    {
+      "id": "pipe_gold",
+      "area": "items",
+      "type": "pipe_skin",
+      "path": "content/items/pipes/pipe_gold.json",
+      "size": 1065,
+      "sha256": "e8413d941b5f3b8ac1aaaa9db54a2a31c3b8bd503afb47bbd9c8f01222880500",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Golden Pipes",
+      "rarity": "epic",
+      "price": {
+        "coins": 1500
+      },
+      "tags": [],
+      "order": 17,
+      "description": "Elegant golden pipes.",
+      "source": "{\n    \"_comment\": \"SAMPLE item from the Happy Bird v2.5.0 example server. Delete or replace before real use.\",\n    \"id\": \"pipe_gold\",\n    \"name\": \"Golden Pipes\",\n    \"description\": \"Elegant golden pipes.\",\n    \"category\": \"pipe_skin\",\n    \"rarity\": \"epic\",\n    \"price\": {\n        \"coins\": 1500\n    },\n    \"render\": {\n        \"ops\": [\n            {\n                \"op\": \"colorize\",\n                \"target\": \"all\",\n                \"top\": [\n                    255,\n                    235,\n                    120\n                ],\n                \"bottom\": [\n                    210,\n                    150,\n                    20\n                ]\n            }\n        ],\n        \"night_ops\": [\n            {\n                \"op\": \"colorize\",\n                \"target\": \"all\",\n                \"top\": [\n                    200,\n                    175,\n                    80\n                ],\n                \"bottom\": [\n                    140,\n                    95,\n                    15\n                ]\n            }\n        ]\n    },\n    \"order\": 17\n}\n",
+      "status": "published",
+      "published_version": 1,
+      "preview": true,
+      "preview_public": true
+    },
+    {
+      "id": "bird_dusk_ember",
+      "area": "drafts",
+      "type": "bird_skin",
+      "path": "content/drafts/birds/bird_dusk_ember.json",
+      "size": 1128,
+      "sha256": "bd49be6b2f28897b42408b21a9c470f792775264e585f1016b1dba921eb13506",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Dusk Ember Bird",
+      "rarity": "epic",
+      "price": {
+        "coins": 1800
+      },
+      "tags": [
+        "orange",
+        "warm"
+      ],
+      "order": 42,
+      "description": "Warm orange feathers with a golden shimmer.",
+      "source": "{\n    \"_comment\": \"SAMPLE draft. Move it to content/items/birds/ to publish.\",\n    \"id\": \"bird_dusk_ember\",\n    \"name\": \"Dusk Ember Bird\",\n    \"description\": \"Warm orange feathers with a golden shimmer.\",\n    \"category\": \"bird_skin\",\n    \"rarity\": \"epic\",\n    \"price\": {\n        \"coins\": 1800\n    },\n    \"tags\": [\n        \"orange\",\n        \"warm\"\n    ],\n    \"render\": {\n        \"recipe\": {\n            \"base\": \"yellow\",\n            \"ops\": [\n                {\n                    \"op\": \"colorize\",\n                    \"target\": \"body\",\n                    \"top\": [\n                        255,\n                        170,\n                        70\n                    ],\n                    \"bottom\": [\n                        220,\n                        80,\n                        60\n                    ]\n                },\n                {\n                    \"op\": \"speckle\",\n                    \"target\": \"body\",\n                    \"color\": [\n                        255,\n                        235,\n                        160\n                    ]\n                }\n            ]\n        }\n    },\n    \"order\": 42\n}\n",
+      "status": "draft",
+      "published_version": null,
+      "preview": true,
+      "preview_public": false
+    },
+    {
+      "id": "bird_e2e_probe_1224",
+      "area": "manifest-only",
+      "type": "bird_skin",
+      "path": "items/birds/bird_e2e_probe_1224.json",
+      "size": 1178,
+      "sha256": "ec1908e155b5f60d848f1420749a19fe62eec26d156cdca1de2c481b26a7f057",
+      "valid": true,
+      "errors": [],
+      "warnings": [
+        "no source file; withdrawn"
+      ],
+      "name": "bird_e2e_probe_1224",
+      "rarity": "",
+      "price": {},
+      "tags": [],
+      "order": 0,
+      "description": "",
+      "status": "withdrawn",
+      "published_version": 1,
+      "preview": false,
+      "preview_public": false
+    }
+  ]
+}

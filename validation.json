@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "ok": true,
+    "publishable": 3,
+    "publishable_valid": 3,
+    "drafts": 1,
+    "drafts_valid": 1,
+    "bird_skin": 3,
+    "pipe_skin": 1,
+    "errors": 0
+  },
+  "errors": [],
+  "duplicates": [],
+  "stray_files": [],
+  "warnings": [],
+  "items": [
+    {
+      "id": "bird_emerald",
+      "area": "items",
+      "type": "bird_skin",
+      "path": "content/items/birds/bird_emerald.json",
+      "size": 1142,
+      "sha256": "805c6507c1b5cd5e8973649641fee477ba5422cfef76b70609fb705bde28506c",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Emerald Bird",
+      "rarity": "rare",
+      "price": {
+        "coins": 600
+      },
+      "tags": [
+        "green",
+        "nature"
+      ],
+      "order": 40,
+      "description": "A beautiful emerald-colored bird."
+    },
+    {
+      "id": "bird_galaxy",
+      "area": "items",
+      "type": "bird_skin",
+      "path": "content/items/birds/bird_galaxy.json",
+      "size": 1399,
+      "sha256": "8bc2bc62406a93cd5fafe830492d746492a249f9501561f468fff059607dc4bc",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Galaxy Bird",
+      "rarity": "legendary",
+      "price": {
+        "coins": 4500
+      },
+      "tags": [
+        "space",
+        "purple"
+      ],
+      "order": 41,
+      "description": "Stardust on deep violet feathers."
+    },
+    {
+      "id": "pipe_gold",
+      "area": "items",
+      "type": "pipe_skin",
+      "path": "content/items/pipes/pipe_gold.json",
+      "size": 1065,
+      "sha256": "e8413d941b5f3b8ac1aaaa9db54a2a31c3b8bd503afb47bbd9c8f01222880500",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Golden Pipes",
+      "rarity": "epic",
+      "price": {
+        "coins": 1500
+      },
+      "tags": [],
+      "order": 17,
+      "description": "Elegant golden pipes."
+    },
+    {
+      "id": "bird_dusk_ember",
+      "area": "drafts",
+      "type": "bird_skin",
+      "path": "content/drafts/birds/bird_dusk_ember.json",
+      "size": 1128,
+      "sha256": "bd49be6b2f28897b42408b21a9c470f792775264e585f1016b1dba921eb13506",
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "name": "Dusk Ember Bird",
+      "rarity": "epic",
+      "price": {
+        "coins": 1800
+      },
+      "tags": [
+        "orange",
+        "warm"
+      ],
+      "order": 42,
+      "description": "Warm orange feathers with a golden shimmer."
+    }
+  ]
+}

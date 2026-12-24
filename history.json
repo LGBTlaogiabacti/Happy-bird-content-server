@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "current": "r0004",
+  "releases": [
+    {
+      "release_id": "r0001",
+      "type": "publish",
+      "rollback_of": null,
+      "content_version": "2.5.0",
+      "manifest_version": 1,
+      "manifest_sha256": "3baf97c79316ca6dd2caab754e0d546a84c4223cb63a317c5356d45718232a1b",
+      "created_at": "2026-12-20T14:35:56Z",
+      "source_commit": "local",
+      "publisher": "local-test",
+      "items_total": 3,
+      "items_enabled": 3,
+      "items_withdrawn": 0,
+      "channel": "v2_5",
+      "compatible_game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "signature": {
+        "status": "unsigned",
+        "public_key_fingerprint": ""
+      },
+      "deployment": {
+        "status": "pending",
+        "checked_at": null,
+        "detail": ""
+      },
+      "changes": {
+        "added": [
+          "bird_emerald",
+          "bird_galaxy",
+          "pipe_gold"
+        ],
+        "updated": [],
+        "withdrawn": [],
+        "reactivated": []
+      }
+    },
+    {
+      "release_id": "r0002",
+      "type": "publish",
+      "rollback_of": null,
+      "content_version": "2.5.1",
+      "manifest_version": 1,
+      "manifest_sha256": "d90db4509a739dff928dd505d5263ef45f1afc774658ea33c5e3a113c45fe457",
+      "created_at": "2026-12-24T13:37:41Z",
+      "source_commit": "0bc3c14bc1c53163784e30e243dab61ba1222701",
+      "publisher": "bootstrap-local",
+      "items_total": 3,
+      "items_enabled": 3,
+      "items_withdrawn": 0,
+      "channel": "v2_5",
+      "compatible_game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "verified",
+        "checked_at": "2026-12-24T13:41:46Z",
+        "detail": "live manifest, Ed25519 signature and 3 items matched r0002 (verified 2026-12-24)"
+      },
+      "changes": {
+        "added": [],
+        "updated": [],
+        "withdrawn": [],
+        "reactivated": []
+      }
+    },
+    {
+      "release_id": "r0003",
+      "type": "publish",
+      "rollback_of": null,
+      "content_version": "2.5.2",
+      "manifest_version": 1,
+      "manifest_sha256": "8c95af18df242f878826b728baaeaf7e0b3eac9020de3e22a2e385a982a434fb",
+      "created_at": "2026-12-24T13:42:21Z",
+      "source_commit": "084fc46b0443887c13c7538940810ac7e5f50a6b",
+      "publisher": "LGBTlaogiabacti",
+      "items_total": 4,
+      "items_enabled": 4,
+      "items_withdrawn": 0,
+      "channel": "v2_5",
+      "compatible_game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 4,
+        "warnings": 0
+      },
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "verified",
+        "checked_at": "2026-12-24T13:42:41Z",
+        "detail": "live manifest and every item matched the release"
+      },
+      "changes": {
+        "added": [
+          "bird_e2e_probe_1224"
+        ],
+        "updated": [],
+        "withdrawn": [],
+        "reactivated": []
+      }
+    },
+    {
+      "release_id": "r0004",
+      "type": "rollback",
+      "rollback_of": "r0001",
+      "content_version": "2.5.3",
+      "manifest_version": 1,
+      "manifest_sha256": "4abc09324843fc533c92c571a5651a2d30d8e1c30e63b603642d0e3d709f1ebe",
+      "created_at": "2026-12-24T13:51:26Z",
+      "source_commit": "503c6be13b65f37a2e12dae8ea4e15b8ca440399",
+      "publisher": "LGBTlaogiabacti",
+      "items_total": 4,
+      "items_enabled": 3,
+      "items_withdrawn": 1,
+      "channel": "v2_5",
+      "compatible_game_versions": "2.5.x",
+      "minimum_game_version": "2.5.0",
+      "validation": {
+        "status": "passed",
+        "publishable_items": 3,
+        "warnings": 0
+      },
+      "signature": {
+        "status": "signed",
+        "public_key_fingerprint": "13a9e240ce3bd303"
+      },
+      "deployment": {
+        "status": "verified",
+        "checked_at": "2026-12-24T14:01:48Z",
+        "detail": "live manifest and every item matched the release"
+      },
+      "changes": {
+        "added": [],
+        "updated": [],
+        "withdrawn": [
+          "bird_e2e_probe_1224"
+        ],
+        "reactivated": []
+      }
+    }
+  ]
+}
